@@ -1702,4 +1702,16 @@
   <string name="no_call_log_selected">Часопіс выклікаў не абраны</string>
   <string name="sim_card_1">SIM %d — выклікі</string>
   <string name="sim_card_2">SIM %d — выклікі</string>
+   <string name="bh_help_and_feedback">Дапамога і зваротная сувязь</string>
+  <string name="bh_more_settings">Дадатковыя налады</string>
+  <string name="bh_pkg_date_talkback">d M HH:mm</string>
+  <string name="bh_premium_service">Прэміяльныя паслугі</string>
+  <string name="call_record_ai_detail_title">Звесткі аб AI-адказе</string>
+  <string name="contact_detail_star_button_starred_talkback">Дададзена ў абранае</string>
+  <string name="contact_detail_star_button_unstarred_talkback">Не дададзена ў абранае</string>
+  <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
+  <string name="miuix_appcompat_cloud_sync_tip_close">Закрыць</string>
+  <string name="miuix_popup_show_description">Усплываючае акно</string>
+  <string name="picker_reverse_selecting_contacts_text">Скасуецца выбар усяго…</string>
+  <string name="picker_selecting_all_contacts_text">Выбар усяго…</string>
 </resources>

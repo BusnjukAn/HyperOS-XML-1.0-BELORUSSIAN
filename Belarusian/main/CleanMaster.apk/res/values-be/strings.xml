@@ -1394,4 +1394,8 @@
   <string name="pref_summary_wechat_clean_settings">Атрымліваць апавяшчэнні, калі памер кошыка WeChat перавышае абраны</string>
   <string name="reminder_interval">Інтэрвал напамінку</string>
   <string name="video_clean_alert">Напамін пра ачыстку відэа</string>
+   <string name="calendar_date_picker_a11y_next_month">Перайсці да наступнага месяца</string>
+  <string name="calendar_date_picker_a11y_prev_month">Перайсці да папярэдняга месяца</string>
+  <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
+  <string name="miuix_popup_show_description">Усплываючае акно</string>
 </resources>

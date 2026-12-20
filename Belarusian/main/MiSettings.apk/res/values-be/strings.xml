@@ -1529,4 +1529,25 @@
   <string name="text_font_preview">Заўсёды верце, што адбудзецца нешта выдатнае.\n0, 1, 2, 3, 4, 5, 6, 7, 8, 9\nAa Bb Cc Dd Ee Ff Gg</string>
   <string name="third_party_fonts">Мае шрыфты</string>
   <string name="time_over_today_landscape">На сёння ўжо не засталося часу</string>
+  <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
+  <string name="fps_v3_app_hz_default">%d Гц (Па змаўчанні)</string>
+  <string name="fps_v3_balanced_120">Збалансаваны %d Гц</string>
+  <string name="fps_v3_closed_extreme">Праграмы, якія не выкарыстоўваюць частату абнаўлення \"Ультра\"</string>
+  <string name="fps_v3_closed_high">Праграмы, якія не выкарыстоўваюць высокую частату абнаўлення</string>
+  <string name="fps_v3_extreme_confirm_message">Гэта можа павялічыць расход зарада батарэi і тэмпературу прылады.</string>
+  <string name="fps_v3_extreme_confirm_title">Уключыць рэжым \"Ультра\" на %d Гц?</string>
+  <string name="fps_v3_extreme_fps">Ультра %d Гц</string>
+  <string name="fps_v3_footer_crazy_mode">\n%1$d. Калі вы ўключыце рэжым максімальнай прадукцыйнасці, праграмы, для якіх зададзена частата ніжэй за %2$d Гц, будуць выкарыстоўваць больш высокую частату абнаўлення. Налады частаты абнаўлення для праграм будуць часова недаступныя.</string>
+  <string name="fps_v3_footer_performance_mode">\n%1$d. Калі вы ўключыце рэжым прадукцыйнасці, праграмы, для якіх зададзена частата ніжэй за %2$d Гц, будуць выкарыстоўваць больш высокую частату абнаўлення. Налады частаты абнаўлення для праграм будуць часова недаступныя.</string>
+  <string name="fps_v3_high_refresh_summary">Для асобных праграм можна выкарыстоўваць частату абнаўлення да %d Гц. Наладзьце частату абнаўлення для кожнай праграмы паводле ўласных пераваг.</string>
+  <string name="fps_v3_high_summary">Зрабіце рух больш плаўным, але гэта прывядзе да большага спажывання зарада батарэі</string>
+  <string name="fps_v3_mode_select">Рэжым</string>
+  <string name="fps_v3_opened_extreme">Праграмы, якія выкарыстоўваюць частату абнаўлення \"Ультра\"</string>
+  <string name="fps_v3_opened_high">Праграмы, якія выкарыстоўваюць высокую частату абнаўлення</string>
+  <string name="fps_v3_restore_default_message">Аднавіць рэкамендаваную сістэмай частату абнаўлення для ўсіх праграм?</string>
+  <string name="fps_v3_restore_default_title">Аднавіць налады</string>
+  <string name="fps_v3_smart_summary">Дынамічна рэгулюйце частату абнаўлення ў залежнасці ад таго, што адлюстроўваецца, каб знайсці баланс паміж плыўнасцю і спажываннем зарада батарэi.</string>
+  <string name="fps_v3_smart_title">Разумны</string>
+  <string name="fps_v3_standard_summary">Да %d Гц для больш працяглай працы ад батарэi</string>
+  <string name="miuix_access_state_desc_unselected">Не абрана</string>
 </resources>

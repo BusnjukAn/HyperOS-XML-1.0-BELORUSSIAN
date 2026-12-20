@@ -352,11 +352,14 @@
         <item>Кіта</item>
         <item>Ташкент</item>
         <item>Бішкек</item>
-    </string-array>
-    <string-array name="clock_bg_setting_entries">
-        <item>Белы</item>
-        <item>Чорны</item>
-        <item>Аўта</item>
+        <item>"В'енцьян"</item>
+        <item>Тбілісі</item>
+        <item>Ерэван</item>
+        <item>Любляна</item>
+        <item>Душанбэ</item>
+        <item>Ашхабад</item>
+        <item>Уагадугу</item>
+        <item>"Сен-П'ер і Мікелон"</item>
     </string-array>
     <string-array name="countries_names_miui">
         <item>Кот-д’Івуар</item>
@@ -647,6 +650,19 @@
         <item>Эквадор</item>
         <item>Узбекістан</item>
         <item>Кыргызстан</item>
+        <item>Лаос</item>
+        <item>Грузія</item>
+        <item>Арменія</item>
+        <item>Славенія</item>
+        <item>Таджыкістан</item>
+        <item>Туркменістан</item>
+        <item>Буркіна-Фасо</item>
+        <item>Францыя</item>
+    </string-array>
+	<string-array name="clock_bg_setting_entries">
+        <item>Белы</item>
+        <item>Чорны</item>
+        <item>Аўта</item>
     </string-array>
     <string-array name="days_of_week">
         <item>Ндз</item>

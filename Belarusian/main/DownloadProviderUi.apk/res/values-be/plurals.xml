@@ -171,4 +171,8 @@
         <item quantity="one">Зрабіць %d элемент прыватным?</item>
         <item quantity="few">Зрабіць %d элемента прыватнымі?</item>
     </plurals>
+	<plurals name="minigame_play_count">
+        <item quantity="other">Гульцоў: %d</item>
+        <item quantity="one">Гульцоў: %d</item>
+    </plurals>
 </resources>

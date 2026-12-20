@@ -1209,4 +1209,22 @@
   <string name="virtual_hardware_voice_message_permission_dialog_btn_enable">Дазволіць</string>
   <string name="virtual_hardware_voice_message_permission_dialog_message">Дазвольце доступ да мікрафона, каб адпраўляць галасавыя паведамленні ў падтрымліваемых праграмах на гэтай прыладзе праз Працоўны стол+</string>
   <string name="virtual_hardware_voice_message_permission_dialog_title">Адпраўляць галасавыя паведамленні праз Працоўны стол+</string>
+  <string name="connect_fail_local_hotspot">На гэтай прыладзе ўключаны пункт доступу. Падлучыце %s да гэтага пункту доступу або выключыце яго і паспрабуйце зноў.</string>
+  <string name="connect_fail_peer_hotspot">На прыладзе %s уключаны пункт доступу. Падлучыце бягучую прыладу да гэтага пункту доступу або выключыце яго на іншай прыладзе і паспрабуйце зноў.</string>
+  <string name="connecting_remote_content">Пераканайцеся, што на прыладах выкананы ўваход у адзін акаўнт Xiaomi і яны падключаны да сеткі</string>
+  <string name="connecting_remote_failed">Не атрымалася падключыцца да камп\'ютара</string>
+  <string name="connecting_remote_permission">Уключыце дыстанцыйнае кіраванне ў наладах Узаемазвязанасцi Xiaomi</string>
+  <string name="connecting_remote_title">Пачакайце…</string>
+  <string name="connecting_remote_xiaomi_pc_permission">Уключыце дыстанцыйнае кіраванне ў Xiaomi PC Manager</string>
+  <string name="mirror_busy_local_hotspot">Прылада занята. Выключыце пункт доступу і паспрабуйце зноў.</string>
+  <string name="mirror_busy_peer_hotspot">Прылада занята. Выключыце пункт доступу на іншай прыладзе і паспрабуйце зноў.</string>
+  <string name="pc_exit_append_collapse">Схаваць элементы кіравання</string>
+  <string name="pc_exit_append_expand">Паказаць элементы кіравання</string>
+  <string name="remote_pc_disconnect_content">Пераканайцеся, што камп\'ютар і сетка працуюць спраўна, і паўтарыце спробу</string>
+  <string name="remote_pc_disconnect_reconnect">Падключыцца зноў</string>
+  <string name="remote_pc_disconnect_title">Дыстанцыйнае кіраванне адключана</string>
+  <string name="remote_pc_not_support_tips">Дыстанцыйнае кіраванне падтрымліваецца толькі на ўнутраным экране</string>
+  <string name="remote_pc_shortcut_title">Ярлыкі</string>
+  <string name="remote_pc_swipe_again_to_exit">Правядзіце яшчэ раз, каб выйсці з дыстанцыйнага кіравання</string>
+  <string name="remote_pc_title">Узаемазвязанасць</string>
 </resources>

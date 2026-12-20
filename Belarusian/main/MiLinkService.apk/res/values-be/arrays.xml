@@ -98,4 +98,18 @@
         <item>Узаемазвязанасць/Агульныя плацяжы</item>
         <item>Агульныя плацяжы;плацяжы паміж прыладамі</item>
     </string-array>
+	<string-array name="passport_account_user_gender_name">
+        <item>Мужчынскі</item>
+        <item>Жаночы</item>
+    </string-array>
+    <string-array name="settings_search_mi_share_tap_share">
+        <item>Перадача дотыкам</item>
+        <item>Узаемазвязанасць/Перадача дотыкам</item>
+        <item>Перадача дотыкам</item>
+    </string-array>
+    <string-array name="settings_search_unlock_device">
+        <item>Міжплатформеннае разблакаванне</item>
+        <item>Узаемазвязанасць/Міжплатформеннае разблакаванне</item>
+        <item>Міжплатформеннае разблакаванне</item>
+    </string-array>
 </resources>

@@ -670,4 +670,17 @@
   <string name="wus_switch_summary_mtk">Выкарыстоўвайце WUS для адладкі. Функцыя даступна толькі ў тым выпадку, калі яна прадастаўляецца вашым аператарам сувязі.</string>
   <string name="ai_call_anti_harass_summary">Аўтаматычна адказваць на патэнцыйныя спам-выклікі, якія не заблакаваныя</string>
   <string name="ai_call_missed_call_summary">Аўтаматычна адказваць на выклікі па дасягненні зададзенага часу</string>
+  <string name="ai_call_advanced_settings_title">Дадатковыя налады</string>
+  <string name="ai_call_common_words_delete">Выдаліць</string>
+  <string name="ai_call_common_words_desc">Наладзьце частыя фразы для хуткіх адказаў. Можна захаваць да %d фраз.</string>
+  <string name="ai_call_common_words_drag">Перацягнуць</string>
+  <string name="ai_call_common_words_example">Добры дзень! Чым я магу дапамагчы?</string>
+  <string name="ai_call_common_words_input">Увядзіце фразу</string>
+  <string name="ai_call_common_words_limit">Можна дадаць не больш за %d фраз</string>
+  <string name="ai_call_common_words_moved">Перамешчана пад \"%s\"</string>
+  <string name="ai_call_common_words_moved_top">Перамешчана ў пачатак</string>
+  <string name="ai_call_common_words_title">Частыя фразы</string>
+  <string name="ai_call_subtitle_switch_title">Субтытры</string>
+  <string name="ai_call_to_text_subtitle">Пераўтварэнне прамовы ў тэкст падчас выкліку</string>
+  <string name="ai_call_typed_reply_phrases_title">Частыя фразы</string>
 </resources>

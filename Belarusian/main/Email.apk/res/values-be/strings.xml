@@ -1740,7 +1740,7 @@
   <string name="permission_write_external_storage_title">Доступ і захаванне фатаграфій і файлаў на прыладзе</string>
   <string name="account_child_dialog_neg_text">Выхад</string>
   <string name="account_child_dialog_pos_text">Згодны</string>
-  <string name="account_child_dialog_text">Калі вы непаўналетні ва ўзросце да 14 гадоў, паведаміце свайму апекуну, што ён павінен прачытаць і прыняць \"Заяву Kingsoft аб абароне асабістых дадзеных непаўналетніх\". Вы таксама павінны атрымаць згоду апекуна, перш чым выкарыстаць нашы сэрвісы або дасылаць нам якую-небудзь асабістую інфармацыю.</string>
+  <string name="account_child_dialog_text">Калі вы непаўналетні ва ўзросце да 14 гадоў, паведаміце свайму апекуну, што ён павінен прачытаць і прыняць \"%1$s\". Вы таксама павінны атрымаць згоду апекуна, перш чым выкарыстаць нашы сэрвісы або дасылаць нам якую-небудзь асабістую інфармацыю.\nКаб цалкам зразумець вашыя правы як карыстальніка, а таксама спосабы, якімі мы апрацоўваем вашыя дадзеныя, прачытайце \"%1$s\"</string>
   <string name="account_child_dialog_title">Заява аб абароне асабістых дадзеных непаўналетніх</string>
   <string name="account_child_save_statement">Заява Kingsoft аб абароне асабістых дадзеных непаўналетніх</string>
   <string name="account_permission_child_statement">Заява аб абароне асабістых дадзеных непаўналетніх</string>
@@ -1749,7 +1749,7 @@
   <string name="account_permission_private_policy">Палітыка прыватнасці</string>
   <string name="account_permission_user_privacy">Ліцэнзійная дамова з канчатковым карыстальнікам</string>
   <string name="privacy_and_private_permission">Згода з Карыстальніцкай дамовай і Палітыкай прыватнасці</string>
-  <string name="account_permission_dialog_text">Калі вы працягнеце, вы адклікаеце сваю згоду з Ліцэнзійнай дамовай з канчатковым карыстальнікам, Палітыкай прыватнасці і Палажэннем аб абароне асабістых дадзеных непаўналетніх. Пасля гэтага вы не зможаце выкарыстоўваць Пошту, а ўсе дадзеныя, створаныя на гэтай прыладзе, будуць выдаленыя.</string>
+  <string name="account_permission_dialog_text">Калі вы працягнеце, вы адклікаеце сваю згоду з %1$s, %2$s, i %3$s. Пасля гэтага вы не зможаце выкарыстоўваць Пошту, а ўсе дадзеныя, створаныя на гэтай прыладзе, будуць выдаленыя.</string>
   <string name="disallow_qq_auth_how_get_auth_code">Як атрымаць код аўтарызацыі?</string>
   <string name="oauth_find_browser_error_description">Калі ласка, усталюйце браўзэр перад уваходам у сістэму</string>
   <string name="close_custom_folder">Схаваць падтэчкі</string>
@@ -1905,4 +1905,5 @@
   <string name="text_input_layout_default_error">Гэта памылка па змаўчанні</string>
   <string name="confirm_save_message_action_delete">Выдаліць чарнавік</string> 
   <string name="confirm_save_message_action_save">Захаваць як чарнавік</string>
+  <string name="ntes_login_auth_failed">Тэрмін дзеяння сеансу ўваходу скончыўся. Калі ласка, вярніцеся назад і ўвайдзіце зноў.</string>
 </resources>

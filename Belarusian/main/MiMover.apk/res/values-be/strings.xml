@@ -1317,4 +1317,10 @@
   <string name="tips_back_screen_not_support">Сістэма старой або новай прылады не падтрымлівае перадачу дадзеных задняга дысплея.</string>
   <string name="tips_back_screen_title">%d. Дадзеныя задняга дысплея</string>
   <string name="miuix_popup_show_description">Усплываючае акно</string>
+  <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
+  <string name="host_double_backup_memory">Для перадачы дадзеных патрабуецца часовае сховішча (кэш). Вызваліце ​​%1$d Гб на новай прыладзе або абярыце для пераносу іншыя дадзеныя. Па завяршэнні перадачы гэта часовае сховішча будзе вызвалена.</string>
+  <string name="hs160_toast_success">Выкарыстоўваецца высакахуткасная перадача дадзеных</string>
+  <string name="hs160_toast_unsupported">Немагчыма выкарыстоўваць высакахуткасную перадачу дадзеных</string>
+  <string name="hs160_wait_summary_china">Гэта зойме каля %d мін. Не пакідайце гэтую старонку і не пераключайцеся паміж сеткамі.</string>
+  <string name="hs160_wait_title">Пераключэнне на канал высакахуткаснай перадачы дадзеных…</string>
 </resources>

@@ -406,4 +406,13 @@
         <item quantity="many">Аднаўленне выдаленых элементаў на працягу %d дзён</item>
         <item quantity="other">Аднаўленне выдаленых элементаў на працягу %d дзён</item>
     </plurals>
+	<plurals name="picker_title_selected">
+        <item quantity="other">Абрана элементаў: %d</item>
+        <item quantity="one">Абрана элементаў: %d</item>
+    </plurals>
+	<plurals name="verify_code_send_desc_more">
+        <item quantity="other">Каб працягнуць, увядзіце код пацверджання, адпраўлены на %6$d прылад, уключаючы %1$s, %2$s, %3$s, %4$s и %5$s</item>
+        <item quantity="few">Каб працягнуць, увядзіце код пацверджання, адпраўлены на %6$d прылады, уключаючы %1$s, %2$s, %3$s, %4$s и %5$s</item>
+        <item quantity="one">Каб працягнуць, увядзіце код пацверджання, адпраўлены на %6$d прыладу, уключаючы %1$s, %2$s, %3$s, %4$s и %5$s.</item>
+    </plurals>
 </resources>

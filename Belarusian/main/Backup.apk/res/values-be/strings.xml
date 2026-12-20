@@ -1359,4 +1359,6 @@
   <string name="nas_restore_notification_title">Аднаўленне гісторыі WeChat з Xiaomi SmartStorage…</string> 
   <string name="nas_split_check_fail">Памылка праверкі. Стварыце рэзервовую копію зноў.</string> 
   <string name="nas_split_check_item_fail">Памылка праверкі</string>
+  <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
+  <string name="miuix_popup_show_description">Усплываючае акно</string>
 </resources>

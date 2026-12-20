@@ -189,4 +189,9 @@
         <item quantity="one">Абраны %1$d элемент</item>
         <item quantity="few">Абрана %1$d элемента</item>
     </plurals>
+	<plurals name="phone_car_upgrade_notification_content_app">
+        <item quantity="other">Абнавіць %1$d праграм</item>
+        <item quantity="one">Абнавіць %1$d праграму</item>
+        <item quantity="few">Абнавіць %1$d праграмы</item>
+    </plurals>
 </resources>

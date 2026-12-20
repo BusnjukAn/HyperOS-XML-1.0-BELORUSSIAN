@@ -1018,4 +1018,24 @@
   <string name="voice_translate_function_name">Пераклад выклікаў і сустрэч</string>
   <string name="voice_translate_summary">Сінхронны пераклад выклікаў і канферэнцый</string>
   <string name="voice_translate_title">AІ-пераклад выклікаў</string>
+  <string name="engine_notice_offline_running">Лакальная мадэль працуе…</string>
+  <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
+  <string name="global_aicore_double_screen_online_translate_toast">Немагчыма выкарыстоўваць аўтаномны пераклад падчас дублявання экрана</string>
+  <string name="global_aicore_offline_double_screen_not_supported_toast">Немагчыма дубляваць кантэнт афлайн</string>
+  <string name="global_aicore_offline_language_not_supported_toast">Для выбранай мовы пераклад у аўтаномным рэжыме не падтрымліваецца</string>
+  <string name="global_aicore_offline_pair_not_supported_toast">Для выбранай мовы пераклад у аўтаномным рэжыме не падтрымліваецца. Спачатку падключыцеся да сеткі.</string>
+  <string name="nano_model_action_downloading">Спампоўка</string>
+  <string name="nano_model_download_failed_toast">Не атрымалася спампаваць. Паспрабуйце зноў.</string>
+  <string name="nano_model_mobile_download_cancel">Скасаваць</string>
+  <string name="nano_model_mobile_download_message">Вы выкарыстоўваеце мабільны інтэрнэт. Для спампоўкі пакетаў перакладу для працы ў аўтаномным рэжыме спатрэбіцца %s Мб дадзеных. Спампаваць усё роўна?</string>
+  <string name="nano_model_mobile_download_title">Увага</string>
+  <string name="nano_model_mobile_download_wifi_only_message">Падлучыцеся да Wi-Fi перад спампоўкай пакета для перакладу ў аўтаномным рэжыме, каб пазбегнуць празмернага расходу мабільнага інтэрнэту.</string>
+  <string name="nano_model_mobile_download_wifi_only_title">Падлучыцеся да Wi-Fi</string>
+  <string name="nano_model_no_network_guide">Узнікла памылка сеткі. Паспрабуйце пакеты для аўтаномнага перакладу.</string>
+  <string name="nano_model_no_network_message">Праверце налады сеткі і паспрабуйце зноў.</string>
+  <string name="nano_model_size_query_failed_toast">Не ўдалося атрымаць памер пакетаў для аўтаномнага перакладу. Пачакайце хвіліну ці дзве і паўтарыце спробу.</string>
+  <string name="nano_model_summary">Падтрымліваецца %1$d моў для перакладу размоў</string>
+  <string name="nano_offline_model_download">Мадэль афлайн-перакладу</string>
+  <string name="nano_offline_package_description">Для перакладу без падлучэння да Інтэрнэту спампуйце пакеты для аўтаномнага перакладу</string>
+  <string name="nano_translation_method_offline_summary">Перакладайце без падлучэння да інтэрнэту</string>
 </resources>

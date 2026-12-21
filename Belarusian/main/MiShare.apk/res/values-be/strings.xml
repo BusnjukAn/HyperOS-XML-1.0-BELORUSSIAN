@@ -792,8 +792,6 @@
   <string name="tap_share_audio_transfer_title">Перадача прайгравання аўдыё</string>
   <string name="tap_share_car_card_describe">Калі аўдыё не прайграваецца, паднясіце тэлефон да NFC-пазнакі аўтамабіля</string>
   <string name="tap_share_car_card_title">Кіраванне аўтамабілем</string>
-  <string name="tap_share_condition_describe_os3">%1$d. Абнавіце ваш тэлефон Xiaomi да Xiaomi HyperOS 3.0 або навей. Пераканайцеся, што ваша прылада падтрымлівае функцыю \"Перадача дотыкам\", выканаўшы пошук Абмен файламі Xiaomi у Наладах.\n%2$d. Пераканайцеся, што на iPhone 12 або навей з iOS 17 або навей усталявана апошняя версія Узаемасувязі Xiaomi.\n%4$d. Пераканайцеся, што абедзве прылады разблакіраваны, а таксама ўключаны NFC, Bluetooth, Wi-Fi і \"Перадача дотыкам\".</string>
-  <string name="tap_share_condition_describe_os3_china">%1$d. Абнавіце ваш тэлефон Xiaomi да Xiaomi HyperOS 3.0 або навей. Пераканайцеся, што ваша прылада падтрымлівае функцыю \"Перадача дотыкам\", выканаўшы пошук Абмен файламі Xiaomi у Наладах.\n%2$d. Пераканайцеся, што на iPhone 12 або навей з iOS 17 або навей усталявана апошняя версія Узаемасувязі Xiaomi.\n%4$d. Пераканайцеся, што абедзве прылады разблакіраваны, а таксама ўключаны NFC, Bluetooth, Wi-Fi і \"Перадача дотыкам\".</string>
   <string name="tap_share_device_usage_condition">Патрабаванні</string>
   <string name="tap_share_help_title">Даведка</string>
   <string name="tap_share_help_with_car">Абмен з аўтамабілем Xiaomi</string>

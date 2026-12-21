@@ -1971,4 +1971,49 @@
         <item quantity="few">Апрацавана %2$d фрагменты на %1$s</item>
         <item quantity="other">Апрацавана %2$d фрагментаў на %1$s</item>
     </plurals>
+	<plurals name="anti_peeping_recommend_selected_tips">
+        <item quantity="other">Хутка ўключыць прыватны дысплей для %1$d праграм</item>
+        <item quantity="one">Хутка ўключыць прыватны дысплей для %1$d праграмы</item>
+        <item quantity="few">Хутка ўключыць прыватны дысплей для %1$d праграм</item>
+    </plurals>
+	<plurals name="background_virus_scan_notification_title">
+        <item quantity="other">Выяўлена %d шкоднасных праграм</item>
+        <item quantity="one">Выяўлена %d шкоднасная праграма</item>
+        <item quantity="few">Выяўлена %d шкоднасныя праграмы</item>
+    </plurals>
+	<plurals name="intercept_accessibility_virus_notifiction_title">
+        <item quantity="other">Заблакавана %d шкоднасных праграм</item>
+        <item quantity="one">Заблакавана %d шкоднасная праграма</item>
+        <item quantity="few">Заблакавана %d шкоднасныя праграмы</item>
+    </plurals>
+	<plurals name="pc_battery_text_hour">
+        <item quantity="other">%d гадз.</item>
+        <item quantity="one">%d гадз.</item>
+        <item quantity="few">%d гадз.</item>
+    </plurals>
+    <plurals name="pc_battery_text_minute">
+        <item quantity="other">%d хв.</item>
+        <item quantity="one">%d хв.</item>
+        <item quantity="few">%d хв.</item>
+    </plurals>
+	<plurals name="pc_smart_charge_notify_summary_long_time_charge">
+        <item quantity="other">За апошнія %1$d дзён сеансы зарадкі былі працяглымі. Зарадка прыпыніцца на %2$s.</item>
+        <item quantity="one">За апошні %1$d дзень сеансы зарадкі былі працяглымі. Зарадка прыпыніцца на %2$s.</item>
+        <item quantity="few">За апошнія %1$d дні сеансы зарадкі былі працяглымі. Зарадка прыпыніцца на %2$s.</item>
+    </plurals>
+	<plurals name="peep_protection_v2_page_count">
+        <item quantity="other">%d старонак</item>
+        <item quantity="one">%d старонка</item>
+        <item quantity="few">%d старонкі</item>
+    </plurals>
+	<plurals name="prem_optimization_notify_action_nomore_text">
+        <item quantity="other">Не нагадваць %d дзён</item>
+        <item quantity="one">Не нагадваць %d дзень</item>
+        <item quantity="few">Не нагадваць %d дні</item>
+    </plurals>
+	<plurals name="uniauth_reset_lockscreen_sub_title">
+        <item quantity="other">Засталося %1$d спроб</item>
+        <item quantity="one">Засталася %1$d спроба</item>
+        <item quantity="few">Засталося %1$d спробы</item>
+    </plurals>
 </resources>

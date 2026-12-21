@@ -57,4 +57,37 @@
    <string-array name="system_folder_operations">
     <item>Новая</item>
    </string-array>
+   <string-array name="translate_language_array">
+        <item>Кітайская (спрошчаная)</item>
+        <item>Англійская</item>
+        <item>Азербайджанская</item>
+        <item>Малайская</item>
+        <item>Чэшская</item>
+        <item>Нямецкая</item>
+        <item>Іспанская</item>
+        <item>Французская</item>
+        <item>Інданезійская</item>
+        <item>Італьянская</item>
+        <item>Вугорская</item>
+        <item>Галандская</item>
+        <item>Узбецкая</item>
+        <item>Польская</item>
+        <item>Партугальская</item>
+        <item>Румынская</item>
+        <item>Славацкая</item>
+        <item>"В'етнамская"</item>
+        <item>Турэцкая</item>
+        <item>Грэцкая</item>
+        <item>Казахская</item>
+        <item>Руская</item>
+        <item>Арабская</item>
+        <item>Хіндзі</item>
+        <item>Тайская</item>
+        <item>Бірманская</item>
+        <item>Карэйская</item>
+        <item>Японская</item>
+        <item>Традыцыйная кітайская (Тайвань)</item>
+        <item>Традыцыйная кітайская (Ганконг)</item>
+        <item>Філіпінская</item>
+    </string-array>
 </resources>

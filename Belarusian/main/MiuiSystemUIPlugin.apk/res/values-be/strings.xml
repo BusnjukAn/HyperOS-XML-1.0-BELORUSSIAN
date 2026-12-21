@@ -730,4 +730,23 @@
   <string name="qs_flip_tile_vibrate">Вібрацыя</string>
   <string name="restart_hint">Націсніце і ўтрымлівайце кнопку сiлкавання на працягу %d сек., каб прымусова перазагрузіць прыладу.</string>
   <string name="flashlight_enter_super_mode_toast">Высокая яркасць можа прывесці да нагрэву прылады пры працяглым выкарыстанні</string>
+  <string name="calendar_date_picker_a11y_next_month">Перайсці да наступнага месяца</string>
+  <string name="calendar_date_picker_a11y_prev_month">Перайсці да папярэдняга месяца</string>
+  <string name="deice_wired_device">Прылада для правадной трансляцыі</string>
+  <string name="deice_wired_headset">Правадныя навушнікі</string>
+  <string name="miplay_subtext_toast_ad_routing_disallowed">Паўтарыце спробу пасля рэкламы</string>
+  <string name="miplay_subtext_toast_device_low_power">Недаступна для праслухоўвання на</string>
+  <string name="miplay_subtext_toast_downloaded_content_routing_disallowed">Немагчыма прайграць гэты трэк</string>
+  <string name="miplay_subtext_toast_error_unknown">Недаступна для праслухоўвання на</string>
+  <string name="miplay_subtext_toast_subscription_required">Патрабуецца прэміум</string>
+  <string name="miplay_subtext_toast_track_unsupported">Немагчыма прайграць гэты трэк</string>
+  <string name="miplay_subtext_toast_unauthorized">Недаступна для праслухоўвання на</string>
+  <string name="miuix_appcompat_action_sheet_default_message">Выбраць</string>
+  <string name="miuix_popup_show_description">Усплывальнае акно</string>
+  <string name="quick_settings_milink_label">Трансляцыя</string>
+  <string name="quick_settings_mishare_advert_all_close">Абмен файламі адключаны</string>
+  <string name="quick_settings_mishare_advert_all_open">Абмен файламі ўключаны на %d хвілін(-ы)</string>
+  <string name="quick_settings_mishare_label">Абмен файламі</string>
+  <string name="quick_settings_screenrecorder_label">Запіс экрана</string>
+  <string name="third_launcher_workbench_forbidden">Іншыя працоўныя сталы не могуць атрымаць доступ да працоўнага стала</string>
 </resources>

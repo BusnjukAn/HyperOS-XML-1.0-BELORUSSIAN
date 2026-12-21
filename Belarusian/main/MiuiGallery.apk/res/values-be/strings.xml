@@ -5152,4 +5152,8 @@
   <string name="password_length_short_prompt">Няправільная даўжыня пароля. Усталюйце пароль з %1$d–%2$d сімвалаў.</string>
   <string name="password_reused_with_in_year">Новы пароль такі ж, як і ў мінулым годзе. Выберыце зусім новы пароль.</string>
   <string name="operation_print">Друк</string>
+  <string name="app_functions_display_description">Праграма \"Галерэя\" з функцыяй пошуку фатаграфій.</string>
+  <string name="merge_pet_people_album_button_title">Аб\'яднаць</string>
+  <string name="google_consent_invalid_dialog_message">Доступ да Google Photos скончыўся. Каб працягнуць, зноў аўтарызуйце доступ.</string>
+  <string name="google_consent_invalid_grant_button">Дазволіць</string>
 </resources>

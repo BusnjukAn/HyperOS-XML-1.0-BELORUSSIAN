@@ -36,4 +36,12 @@
         <item quantity="many">Калі вы выдаліце паролі зараз, пры наступным уваходзе вам давядзецца ўводзіць іх уручную.\nВыдаліць паролі для абраных %1$s праграмы?</item>
         <item quantity="other">Калі вы выдаліце паролі зараз, пры наступным уваходзе вам давядзецца ўводзіць іх уручную.\nВыдаліць паролі для абраных %1$s праграмы?</item>
     </plurals>
+	<plurals name="error_data_in_transfer">
+        <item quantity="other">Перадача дадзеных завершыцца праз %d г.</item>
+        <item quantity="one">Перадача дадзеных завершыцца праз %d г.</item>
+    </plurals>
+    <plurals name="num_minutes_ago">
+        <item quantity="other">%d хв. таму</item>
+        <item quantity="one">1 хв. таму</item>
+    </plurals>
 </resources>

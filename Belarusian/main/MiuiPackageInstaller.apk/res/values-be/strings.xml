@@ -1538,4 +1538,5 @@
   <string name="title_updated">Праграма абноўлена</string>
   <string name="title_updating">Ідзе абнаўленне…</string>
   <string name="update_without_verifying">Абнавіць без спраўджання</string>
+  <string name="store_guide_popup_jump_fail">Немагчыма адкрыць краму праграм</string>
 </resources>

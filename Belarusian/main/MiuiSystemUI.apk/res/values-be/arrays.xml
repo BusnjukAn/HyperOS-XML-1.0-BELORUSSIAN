@@ -499,4 +499,28 @@
         <item>Выключана</item>
         <item>Уключана</item>
     </string-array>
+	<string-array name="hearing_device_input_routing_options">
+        <item>Мікрафон слыхавога апарата</item>
+        <item>Мікрафон гэтага тэлефона</item>
+    </string-array>
+	<string-array name="tile_states_desktopeffects">
+        <item>Недаступна</item>
+        <item>Выключана</item>
+        <item>Уключана</item>
+    </string-array>
+	<string-array name="tile_states_font_scaling">
+        <item>Недаступна</item>
+        <item>Выключана</item>
+        <item>Уключана</item>
+    </string-array>
+	<string-array name="tile_states_modes_dnd">
+        <item>Недаступна</item>
+        <item>Выключана</item>
+        <item>Уключана</item>
+    </string-array>
+	<string-array name="tile_states_notes">
+        <item>Недаступна</item>
+        <item>Выключана</item>
+        <item>Уключана</item>
+    </string-array>
 </resources>

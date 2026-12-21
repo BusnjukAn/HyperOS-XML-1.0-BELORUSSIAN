@@ -20,4 +20,12 @@
         <item>Праграма па змаўчанні</item>
         <item>Кланаваная праграма</item>
     </string-array>
+	<string-array name="screen_key_position_action">
+        <item>Кнопка \"Меню\" злева, кнопка \"Назад\" справа</item>
+        <item>Кнопка \"Назад\" злева, кнопка \"Меню\" справа</item>
+    </string-array>
+    <string-array name="screen_key_press_action">
+        <item>Паказаць нядаўнія праграмы</item>
+        <item>Паказаць меню</item>
+    </string-array>
 </resources>

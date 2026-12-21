@@ -1065,4 +1065,16 @@
         <item quantity="other">Засталося спроб: %1$d</item> 
         <item quantity="one">Засталося спроб: %1$d</item> 
     </plurals>
+	<plurals name="rp_time_hours">
+        <item quantity="other">%d г.</item>
+        <item quantity="one">%d г.</item>
+    </plurals>
+    <plurals name="rp_time_minutes">
+        <item quantity="other">%d хв.</item>
+        <item quantity="one">%d хв.</item>
+    </plurals>
+	<plurals name="miui_sos_launching_summary_new">
+        <item quantity="other">Актывацыя экстранага выкліку праз %d сек.</item>
+        <item quantity="one">Актывацыя экстранага выкліку праз %d сек.</item>
+    </plurals>
 </resources>

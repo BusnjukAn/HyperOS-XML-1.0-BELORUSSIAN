@@ -230,4 +230,10 @@
         <item quantity="one">Абраны %1$d элемент</item>
         <item quantity="few">Абрана %1$d элемента</item>
     </plurals>
+	<plurals name="search_all_records_hint">
+        <item quantity="other">%d запісаў</item>
+        <item quantity="one">%d запіс</item>
+        <item quantity="few">%d запісы</item>
+        <item quantity="many">%d запісаў</item>
+    </plurals>
 </resources>

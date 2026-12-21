@@ -495,4 +495,18 @@
         <item quantity="other">%d сек.</item>
         <item quantity="one">%d сек.</item>
     </plurals>
+	<plurals name="notification_number">
+        <item quantity="one">%d апавяшчэнне</item>
+        <item quantity="few">%d апавяшчэння</item>
+        <item quantity="many">%d апавяшчэнняў</item>
+        <item quantity="other">%d апавяшчэнняў</item>
+    </plurals>
+	<plurals name="notification_rules_from_items">
+        <item quantity="other">" ад "&lt;annotation valueField="true">^1 + ящчэ ^2&lt;/annotation></item>
+        <item quantity="one">" ад "&lt;annotation valueField="true">^1&lt;/annotation></item>
+    </plurals>
+    <plurals name="notification_rules_keyword_items">
+        <item quantity="other">" якія ўтрымліваюць "&lt;annotation valueField="true">“^1” + яшчэ ^2&lt;/annotation></item>
+        <item quantity="one">" якія ўтрымліваюць "&lt;annotation valueField="true">“^1”&lt;/annotation></item>
+    </plurals>
 </resources>

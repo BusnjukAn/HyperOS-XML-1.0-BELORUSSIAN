@@ -156,4 +156,12 @@
         <item quantity="few">Пераматаць назад на %d секунды</item>
         <item quantity="many">Пераматаць назад на %d секунд</item>
     </plurals>
+	<plurals name="pc_battery_text_hour">
+        <item quantity="other">%d г.</item>
+        <item quantity="one">%d г.</item>
+    </plurals>
+    <plurals name="pc_battery_text_minute">
+        <item quantity="other">%d хв.</item>
+        <item quantity="one">%d хв.</item>
+    </plurals>
 </resources>

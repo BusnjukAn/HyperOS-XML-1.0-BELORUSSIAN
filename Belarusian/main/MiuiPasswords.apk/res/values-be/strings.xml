@@ -510,4 +510,6 @@
   <string name="security_chip_root_key_protect">Карнявыя ключы абаронены спецыяльным абароненым чыпам і недаступныя для сістэмы або іншых праграм</string> 
   <string name="security_chip_safe_box">Апаратнае абароненае сховішча</string> 
   <string name="security_chip_title">Абаронены чып</string>
+  <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
+  <string name="password_detail_toast_copy_failed">Не ўдалося скапіяваць</string>
 </resources>

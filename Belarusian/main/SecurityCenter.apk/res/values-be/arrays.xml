@@ -262,4 +262,18 @@
         <item>Збалансавана</item>
         <item>Высокая якасць</item>
     </string-array>
+	<string-array name="anti_peeping_apps_spinner_notify_type">
+        <item>Дынамічны востраў</item>
+        <item>Вібрацыя</item>
+    </string-array>
+	<string-array name="peep_protection_v2_notify_types">
+        <item>Дынамічны востраў</item>
+        <item>Вібрацыя</item>
+        <item>Выкл.</item>
+    </string-array>
+    <string-array name="peep_protection_v2_notify_types_v2">
+        <item>Дынамічны востраў</item>
+        <item>Вібрацыя</item>
+        <item>Выкл.</item>
+    </string-array>
 </resources>

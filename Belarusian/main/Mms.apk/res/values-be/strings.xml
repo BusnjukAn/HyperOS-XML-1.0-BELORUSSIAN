@@ -1986,7 +1986,6 @@
   <string name="setting_internet_message_on_simIndex">Бясплатны абмен паведамленнямі праз інтэрнэт (SIM %d)</string>
   <string name="setting_smart_server">Смарт-вызначальнік ідэнтыфікатара адпраўніка</string>
   <string name="sim_card_not_detected_service_unavailable">Не ўдалося знайсці SIM-карту. Немагчыма карыстацца гэтым сэрвісам.</string>
-  <string name="vital_signs_data_high_bpm_multi">Высокі пульс, некалькі разоў за апошнюю гадзіну. Самы апошні: %1$d–%2$d вуд/хв. (%3$s–%4$s)</string>
   <string name="give_up">Скасаваць</string>
   <string name="miuix_appcompat_action_sheet_default_message">Абраць</string>
   <string name="need_to_discard_message">Скасаваць чарнавік?</string>
@@ -2020,4 +2019,30 @@
   <string name="default_sms_permission_message">Усталюйце праграму \"Паведамленні\" у якасці праграмы для абмену тэкставымі паведамленнямі па змаўчанні, каб мець магчымасць выдаляць SMS. Гэта можна зрабіць у Наладах > Праграмы > Стандартныя праграмы > Паведамленні.</string> 
   <string name="default_sms_permission_title">Усталяваць праграму \"Паведамленні\" у якасці праграмы па змаўчанні</string>
   <string name="emergency_alert_history_records">Гісторыя абвестак аб надзвычайных сітуацыях</string>
+  <string name="calendar_date_picker_a11y_next_month">Змяніць на наступны месяц</string>
+  <string name="calendar_date_picker_a11y_prev_month">Змяніць на папярэдні месяц</string>
+  <string name="date_and_time">Дата і час</string>
+  <string name="flatshow_page_no">%1$d</string>
+  <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
+  <string name="miuix_access_state_desc_unselected">Не абрана</string>
+  <string name="miuix_appcompat_cloud_sync_tip_close">Закрыць</string>
+  <string name="miuix_popup_show_description">Усплываючае акно</string>
+  <string name="miuix_text_toolbar_select">Абярыце</string>
+  <string name="pref_title_sms_block_setting">Чорны спіс</string>
+  <string name="rcs_chatbot_permission_agree">Дазволіць</string>
+  <string name="rcs_chatbot_permission_disagree">Забараніць</string>
+  <string name="rcs_chatbot_permission_settings">Дадатковыя налады</string>
+  <string name="rcs_chatbot_request_contact_desc">%s запытвае доступ да вашых кантактаў. Дазволіць?</string>
+  <string name="rcs_chatbot_request_contact_title">Дазволіць доступ да кантактаў</string>
+  <string name="rcs_chatbot_request_location_desc">%s запытвае доступ да вашага месцазнаходжання. Дазволіць?</string>
+  <string name="rcs_chatbot_request_location_title">Дазволіць доступ да месцазнаходжання</string>
+  <string name="rcs_chatbot_share_contact">Падзяліцца кантактамі</string>
+  <string name="rcs_chatbot_share_location">Падзяліцца месцазнаходжаннем</string>
+  <string name="rcs_not_uniform">Выкарыстоўваная вамі SIM-карта не адпавядае абранаму аператару. Скарыстайцеся іншай SIM-картай.</string>
+  <string name="search_path_app_settings">Налады праграм</string>
+  <string name="search_path_other_settings">Дадатковыя налады</string>
+  <string name="search_path_system_app_settings">Налады сістэмных праграм</string>
+  <string name="send_to_index_contact">Адпраўлена %1$s з %2$s…</string>
+  <string name="unselected_message">Неабранае паведамленне</string>
+  <string name="vital_signs_data_high_bpm_multi" formatted="false">Высокі пульс, некалькі разоў за апошнюю гадзіну. Самы апошні: %1$d%–2$d вуд/хв. (%3$s–%4$s)</string>
 </resources>

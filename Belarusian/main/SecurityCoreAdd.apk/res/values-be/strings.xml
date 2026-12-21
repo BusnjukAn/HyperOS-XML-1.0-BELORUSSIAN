@@ -64,7 +64,7 @@
   <string name="createUserFail">Не атрымалася стварыць</string>
   <string name="creating_app_icon">Стварэнне цэтліка…</string>
   <string name="cta_declaration_agree_and_continue">Згадзіцца</string>
-  <string name="cta_declaration_message_format" formatted="false">Вы павінны прачытаць і прыняць нашы &lt;font color=%s>&lt;a href=%s>%s&lt;/a>&lt;/font> перад актывацыяй Рэжыму прадпрыемства. Для актывацыі прыладзе патрабуецца падлучэнне да Інтэрнэту. Вы згодны?</string>
+  <string name="cta_declaration_message_format" formatted="false">Вы павінны прачытаць і прыняць нашы &lt;font color=%s>&lt;a href=%s>Палітыку прыватнасці&lt;/a>&lt;/font> перад актывацыяй Рэжыму прадпрыемства. Для актывацыі прыладзе патрабуецца падлучэнне да Інтэрнэту. Вы згодны?</string>
   <string name="cta_declaration_title">Умовы і палажэнні</string>
   <string name="current_space">Бягучая прастора</string>
   <string name="dataSafe">Выкарыстоўвайце яе як асобную прыладу.</string>
@@ -699,8 +699,8 @@
   <string name="can_not_switch_when_extreme_endurance_battery_active">Немагчыма выкарыстоўваць другую прастору з-за нізкага зараду батарэі</string>
   <string name="can_not_switch_when_desktop_mode">Немагчыма пераключацца паміж прасторамі ў рэжыме працоўнай станцыі</string>
   <string name="advanced_gesture">Карыстальніцкія жэсты</string>
-  <string name="ai_button_title">Кнопка Mi ШI</string>
-  <string name="ai_button_title_global">Кнопка ШI</string>
+  <string name="ai_button_title">Кнопка Mi AI</string>
+  <string name="ai_button_title_global">Кнопка AI</string>
   <string name="app_switch_key">Апошнія</string>
   <string name="application_label">Налады ўводу</string>
   <string name="auto_disable_screenbuttons_ask">Пытаць перад адключэннем</string>
@@ -848,9 +848,9 @@
   <string name="knock_edge_area_invalid">Гэты жэст не працуе побач з бакамі экрана</string>
   <string name="knock_guide_dialog_title">Выберыце дзеянне для гэтага жэсту. Вы можаце змяніць яго пазней у раздзеле \"Налады > Дадатковыя налады > Цэтлiкі кнопак\".</string>
   <string name="knock_guide_drive_desc">Рабіць здымкі экрана за рулём</string>
-  <string name="knock_guide_launch_desc">Актываваць Mi ШI, калі прылада ляжыць на стале</string>
+  <string name="knock_guide_launch_desc">Актываваць Mi AI, калі прылада ляжыць на стале</string>
   <string name="knock_guide_set_screenshot">Здымак экрана</string>
-  <string name="knock_guide_sub_title">Вы можаце актываваць Mi ШI або зрабіць здымак экрана пры дапамозе пастуквання па экране костачкай пальца</string>
+  <string name="knock_guide_sub_title">Вы можаце актываваць Mi AI або зрабіць здымак экрана пры дапамозе пастуквання па экране костачкай пальца</string>
   <string name="knock_guide_title">Падвойны націск косткай</string>
   <string name="knock_long_press_horizontal_slid">Націсніце і правядзіце гарызантальна пры дапамозе сустава пальца</string>
   <string name="knock_slide_shape">Намалюйце круг пры дапамозе сустава пальца</string>
@@ -881,7 +881,7 @@
   <string name="launch_accessibility_environmental_speech_recognition">Разнаванне навакольнага гуку</string>
   <string name="launch_accessibility_hear_sound_subtitle">Субтытры Mi Ditto</string>
   <string name="launch_accessibility_voice_control">Галасавое кіраванне</string>
-  <string name="launch_ai_shortcut">Цэтлік Mi ШI</string>
+  <string name="launch_ai_shortcut">Цэтлік Mi AI</string>
   <string name="launch_alipay_health_code">Код здароўя Alipay</string>
   <string name="launch_alipay_health_code_auto_close">Цэтлiк кода здароўя Alipay больш не даступны. Вы можаце пераключыцца на іншы цэтлiк.</string>
   <string name="launch_alipay_payment_code">Код плацяжу Alipay</string>
@@ -1164,7 +1164,7 @@
   <string name="keyboard_connect_lose_text">Страта сувязі з клавіятурай</string>
   <string name="keyboard_connect_low_electricity_text">Батарэя клавіятуры разраджана. Падлучыце яе да крыніцы сiлкавання.</string>
   <string name="keyboard_connect_success_text">Клавіятура паспяхова падлучана</string>
-  <string name="knock_guide_set_voiceassist">Mi ШI</string>
+  <string name="knock_guide_set_voiceassist">Mi AI</string>
   <string name="laser_guide_laser_summary">Націсніце і ўтрымлівайце кнопку пражэктара, каб выкарыстоўваць стілус у якасці паказальніка, затым адпусціце, каб скончыць</string>
   <string name="laser_guide_laser_title">Паказальнік</string>
   <string name="laser_guide_mark_summary_first">Націсніце кнопку пражэктара, каб уключыць або выключыць вылучэнне</string>
@@ -1196,7 +1196,7 @@
   <string name="tutorial_music_singer">Сара Проктор</string>
   <string name="tutorial_music_song_title_next">Перапынкі (рэмікс Джоі Пекорара)</string>
   <string name="tutorial_music_song_title_pre">Ізаляцыйная мара</string>
-  <string name="voice_assist">Mi ШI</string>
+  <string name="voice_assist">Mi AI</string>
   <string name="launch_accessibility_live_subtitles">Разумныя субтытры</string>
   <string name="launch_accessibility_live_subtitles_full_screen">Поўнаэкранныя разумныя субтытры</string>
   <string name="title_backup_and_recovery">Рэзервовае капіяванне і аднаўленне</string>
@@ -1628,4 +1628,55 @@
   <string name="launch_wechat_code_failed_need_install_toast">Спачатку ўсталюйце WeChat</string>
   <string name="launch_wechat_pay_code_failed_need_install_title">Не атрымалася адкрыць код для аплаты WeChat</string>
   <string name="three_gesture_up">Правядзіце ўверх трыма пальцамі</string>
+  <string name="backtap_gesture_prompt_for_fold">Дакраніцеся да задняй часткі складзенага тэлефона, каб выкарыстоўваць хуткія дзеянні</string>
+  <string name="calendar_date_picker_a11y_next_month">Перайсці да наступнага месяца</string>
+  <string name="calendar_date_picker_a11y_prev_month">Перайсці да папярэдняга месяца</string>
+  <string name="ent_appfunction_description">Карпаратыўны рэжым – гэта ўбудаваная функцыя MIUI, якая пасля актывацыі адкрывае доступ да карпаратыўных магчымасцяў і API для аўтарызаваных праграм.</string>
+  <string name="enterprise_mode_description">Пашыраныя магчымасці налады на ўзроўні сістэмы для прадпрыемстваў</string>
+  <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
+  <string name="four_five_fingers_pinch_into_overview">Звядзіце чатыры ці пяць пальцаў, каб адкрыць Агляд.</string>
+  <string name="freeform_guide_dialog_freeform_close_summary">Каб закрыць ўсплывальнае акно, націсніце і ўтрымлівайце панэль дзеянняў, а затым правядзіце уверх</string>
+  <string name="freeform_guide_dialog_freeform_close_title">Закрыць плывучыя вокны</string>
+  <string name="freeform_guide_dialog_freeform_resize_title">Змяніць памер плывучых вокнаў</string>
+  <string name="freeform_guide_dialog_got_it_button">Зразумела</string>
+  <string name="freeform_guide_dialog_multi_split_overview_summary">Каб адкрыць агляд, звядзіце чатыры ці пяць пальцаў. Вы можаце змяніць парадак або закрыць вокны.</string>
+  <string name="freeform_guide_dialog_multi_split_title">Агляд</string>
+  <string name="freeform_guide_dialog_split_double_title">Закрыць камбінацыю Падзялення экрана</string>
+  <string name="freeform_guide_dialog_split_multi_summary">Правядзіце пальцам уверх ад ніжняй часткі экрана да левага верхняга вугла, каб дадаць праграму. Вы можаце дадаць да %d праграм.</string>
+  <string name="freeform_guide_dialog_split_multi_title">Адкрыць камбінацыю Падзялення экрана</string>
+  <string name="freeform_guide_dialog_triple_split_drag_summary">Націсніце і ўтрымлівайце панэль кіравання акном, а затым перацягніце, каб змяніць становішча праграмы.</string>
+  <string name="freeform_guide_dialog_triple_split_swipe_summary">Правядзіце трыма пальцамі па гарызанталі, каб хутка праглядзець праграмы ў камбінаваным рэжыме Падзяленне экрана.</string>
+  <string name="freeform_guide_dialog_triple_split_title">Выкарыстоўваць камбінацыю Падзялення экрана</string>
+  <string name="freeform_guide_swipe_up_into_split_summary_fold">Правядзіце пальцам уверх ад ніжняй часткі праграмы да верхняга левага вугла, каб адкрыць падзелены экран.\nНа ўнутраным экране правядзіце пальцам уверх ад ніжняй часткі камбінацыі падзеленага экрана да верхняга левага вугла, каб адкрыць некалькі вокнаў.</string>
+  <string name="freeform_guide_swipe_up_into_split_summary_pad">Правядзіце пальцам уверх ад ніжняй часткі праграмы да верхняга левага вугла, каб адкрыць рэжым падзеленага экрана.\nПравядзіце пальцам уверх ад ніжняй часткі камбінацыі падзеленага экрана да верхняга левага вугла, каб адкрыць некалькі вокнаў.</string>
+  <string name="freeform_guide_swipe_up_into_split_title">Правядзіце пальцам уверх, каб адкрыць падзелены экран</string>
+  <string name="gesture_shortcut_ai_memory_intro_1">Пра памяць Xiaomi Hyper XiaoAi</string>
+  <string name="gesture_shortcut_ai_memory_intro_2">&lt;Data&gt;Распазнавайце змесціва экрана і запамінайце важную інфармацыю з дапамогай функцыі памяці Xiaomi Hyper XiaoAi. &lt;font color=%1$s&gt;&lt;a href=%2$s&gt;Даведацца больш&lt;/a&gt;&lt;/font&gt;&lt;/Data&gt;</string>
+  <string name="gesture_to_move_window">Перамяшчайце вокны па гарызанталі трыма пальцамі</string>
+  <string name="gesture_to_overview">Агляд</string>
+  <string name="launch_wallet_non_nfc_summary">Аплата з дапамогай Google Кашалька</string>
+  <string name="launch_wallet_summary">Аплата з дапамогай кашалька па змаўчанні</string>
+  <string name="launch_wallet_title">Кашалёк</string>
+  <string name="miuix_appcompat_action_sheet_default_message">Выбраць</string>
+  <string name="miuix_bottom_sheet_accessibility_scroll_down_to_close">Правядзіце ўніз для закрыцця</string>
+  <string name="miuix_bottom_sheet_accessibility_scroll_down_to_half_screen">Правядзіце ўніз, каб пераключыцца на палову экрана</string>
+  <string name="miuix_bottom_sheet_accessibility_scroll_down_to_minimized">Правядзіце ўніз, каб згарнуць</string>
+  <string name="miuix_bottom_sheet_accessibility_scroll_up_to_half_screen">Правядзіце ўверх, каб пераключыцца на палову экрана</string>
+  <string name="miuix_bottom_sheet_accessibility_scroll_up_to_maximized">Правядзіце уверх, каб разгарнуць</string>
+  <string name="miuix_bottom_sheet_accessibility_state_half_screen">На палову экрана</string>
+  <string name="miuix_bottom_sheet_accessibility_state_maximized">Разгорнута</string>
+  <string name="miuix_bottom_sheet_accessibility_state_minimized">Згорнута</string>
+  <string name="miuix_bottom_sheet_accessibility_switch_to_half_screen">Пераключыцца на палову экрана</string>
+  <string name="miuix_bottom_sheet_accessibility_switch_to_maximized">Разгарнуць</string>
+  <string name="miuix_bottom_sheet_accessibility_switch_to_minimized">Згарнуць</string>
+  <string name="miuix_popup_show_description">Усплывальнае акно</string>
+  <string name="miuix_popup_window_default_title">Усплывальнае акно</string>
+  <string name="stylus_slide_ota_update">Абнаўлення прашыўкі</string>
+  <string name="stylus_slide_ota_update_fail">Не атрымалася абнавіць. Паспрабуйце яшчэ раз.</string>
+  <string name="stylus_slide_ota_update_message">Абнавіце прашыўку стылуса, каб мець магчымасць карыстацца гэтай функцыяй. Абнавіць зараз?</string>
+  <string name="stylus_slide_ota_update_success">Абноўлена паспяхова. Жэсты пальцам выключаны.</string>
+  <string name="stylus_slide_summary">Калі вы выключыце гэтую функцыю, вы не зможаце слізгаць уверх ці ўніз па стілусу, каб наладзіць таўшчыню пэндзля або перагарнуць старонкі.</string>
+  <string name="stylus_slide_title">Без перамяшчэння</string>
+  <string name="three_fingers_slide_horizontally_move_window">Калі пры выкарыстанні камбінацыі падзеленага экрана вокны выходзяць за межы экрана, правядзіце трыма пальцамі па гарызанталі, каб перамясціць іх.</string>
+  <string name="wallet_nfc_guide_html">&lt;Data&gt;Усталюйце кашалёк па змаўчанні ў &lt;font color=%1$s&gt;&lt;a href=%2$s&gt;Налады &gt; Дадатковыя параметры падключэння &gt; NFC &gt; Абярыце карту па змаўчанні&lt;/a&gt;&lt;/font&gt;&lt;/Data&gt;</string>
 </resources>

@@ -1122,4 +1122,11 @@
   <string name="translate_recognized_error">"Немагчыма знайсці тэкст на мэтавай мове"</string> 
   <string name="translate_recognized_without_text">"Не атрымалася распазнаць тэкст"</string> 
   <string name="translate_service_error">Адбылася памылка сервера. Паспрабуйце яшчэ раз.</string>
+  <string name="calendar_date_picker_a11y_next_month">Перайсці да наступнага месяца</string>
+  <string name="calendar_date_picker_a11y_prev_month">Перайсці да папярэдняга месяца</string>
+  <string name="copynull">Не ўдалося знайсці кантэнт для капіявання</string>
+  <string name="miuix_appcompat_action_sheet_default_message">Абраць</string>
+  <string name="miuix_popup_show_description">Усплываючае акно</string>
+  <string name="text_result_copy">Капiяваць</string>
+  <string name="text_result_save">Захаваць</string>
 </resources>

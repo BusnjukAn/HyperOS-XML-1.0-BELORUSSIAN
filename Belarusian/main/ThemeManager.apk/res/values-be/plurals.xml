@@ -478,4 +478,71 @@
         <item quantity="many">Увядзіце %1$d–%2$d сімвалаў</item>
         <item quantity="other">Увядзіце %1$d–%2$d сімвалаў</item>
     </plurals>
+	<plurals name="group_photo_select_bg_title">
+        <item quantity="other">Абярыце %1$d фонаў %2$s</item>
+        <item quantity="one">Абярыце %1$d фон %2$s</item>
+        <item quantity="few">Абярыце %1$d фоны %2$s</item>
+    </plurals>
+    <plurals name="group_photo_select_person_title">
+        <item quantity="other">Абярыце %1$d суб\'ектаў %2$s</item>
+        <item quantity="one">Абярыце %1$d суб\'ект %2$s</item>
+        <item quantity="few">Абярыце %1$d суб\'екты %2$s</item>
+    </plurals>
+    <plurals name="rear_ai_app_pic_count_limit_toast">
+        <item quantity="other">Абярыце да %d выяў</item>
+        <item quantity="one">Абярыце да %d выявы</item>
+        <item quantity="few">Абярыце да %d выяў</item>
+    </plurals>
+    <plurals name="rear_screen_ai_app_added_count">
+        <item quantity="other">%d праграм</item>
+        <item quantity="one">%d праграма</item>
+        <item quantity="few">%d праграмы</item>
+    </plurals>
+    <plurals name="rear_screen_free_count">
+        <item quantity="other">Вы можаце стварыць яшчэ %d разоў</item>
+        <item quantity="one">Вы можаце стварыць яшчэ %d раз</item>
+        <item quantity="few">Вы можаце стварыць яшчэ %d разы</item>
+    </plurals>
+    <plurals name="rear_screen_total_count">
+        <item quantity="other">Усяго %d разоў</item>
+        <item quantity="one">Усяго %d раз</item>
+        <item quantity="few">Усяго %d разы</item>
+    </plurals>
+	<plurals name="rear_ai_companion_generate_too_frequent_toast">
+        <item quantity="one">Занадта шмат спроб. Паўтарыце праз %1$d хвіліну.</item>
+        <item quantity="few">Занадта шмат спроб. Паўтарыце праз %1$d хвіліны.</item>
+        <item quantity="other">Занадта шмат спроб. Паўтарыце праз %1$d хвілін.</item>
+    </plurals>
+    <plurals name="rear_screen_delete_confirm_credits_message">
+        <item quantity="one">"Выкарыстаны %d бал Xiaomi Hyper XiaoAi. Пры выдаленні ён не будзе вернуты."</item>
+        <item quantity="few">"Выкарыстана %d балы Xiaomi Hyper XiaoAi. Пры выдаленні яны не будуць вернуты."</item>
+        <item quantity="other">"Выкарыстана %d балаў Xiaomi Hyper XiaoAi. Пры выдаленні яны не будуць вернуты."</item>
+    </plurals>
+    <plurals name="rear_screen_generate_cost_super_ai_credits">
+        <item quantity="one">Гэта будзе каштаваць %d бал Xiaomi Hyper XiaoAi.</item>
+        <item quantity="few">Гэта будзе каштаваць %d балы Xiaomi Hyper XiaoAi.</item>
+        <item quantity="other">Гэта будзе каштаваць %d балаў Xiaomi Hyper XiaoAi.</item>
+    </plurals>
+    <plurals name="rear_screen_generate_cost_super_ai_credits_message">
+        <item quantity="one">Гэта будзе каштаваць %d бал Xiaomi Hyper XiaoAi.</item>
+        <item quantity="few">Гэта будзе каштаваць %d балы Xiaomi Hyper XiaoAi.</item>
+        <item quantity="other">Гэта будзе каштаваць %d балаў Xiaomi Hyper XiaoAi.</item>
+    </plurals>
+    <plurals name="rear_screen_stop_generate_credits_message">
+        <item quantity="one">"Выкарыстаны %d бал Xiaomi Hyper XiaoAi. Пры прыпынку ён не будзе вернуты."</item>
+        <item quantity="few">"Выкарыстана %d балы Xiaomi Hyper XiaoAi. Пры прыпынку яны не будуць вернуты."</item>
+        <item quantity="other">"Выкарыстана %d балаў Xiaomi Hyper XiaoAi. Пры прыпынку яны не будуць вернуты."</item>
+    </plurals>
+	<plurals name="rear_ai_companion_build_limit_message"> 
+        <item quantity="other">За адзін раз можна стварыць да %1$d персанажаў.</item> 
+        <item quantity="one">За адзін раз можна стварыць да %1$d персанажа.</item> 
+    </plurals> 
+    <plurals name="rear_ai_companion_monthly_free_quota"> 
+        <item quantity="other">У гэтым месяцы даступна %1$d бясплатных стварэнняў</item> 
+        <item quantity="one">У гэтым месяцы даступна %1$d бясплатнае стварэнне</item> 
+    </plurals> 
+    <plurals name="rear_screen_free_usage_remaining_first_sale"> 
+        <item quantity="other">Да %1$d/%2$d даступна яшчэ %3$d бясплатных стварэнняў</item> 
+        <item quantity="one">Да %1$d/%2$d даступна яшчэ %3$d бясплатнае стварэнне</item> 
+    </plurals>
 </resources>

@@ -14479,7 +14479,6 @@ Xiaomi нястомна стварае цудоўныя прадукты па с
   <string name="ldp_uni_auth_remove_password_title">Каб адключыць блакаванне экрана, праверце свой адбітак пальца</string>
   <string name="legal_information_purpose">Дазваляе праглядзець юрыдычныя дакументы і згадкі, звязаныя з праграмным забеспячэннем і актывамі прылады, уключаючы ліцэнзіі трэціх бакоў і інфармацыю аб зыходным кодзе.</string>
   <string name="license_purpose">Доступ да ліцэнзій праграмных кампанентаў трэціх бакоў.</string>
-  <string name="link_speed">%1$d мбіт/с</string>
   <string name="live_caption_off_summary">Выключана / Дадаваць субцітры да выклікаў, відэа і да іншых мультымедыя</string>
   <string name="live_caption_on_summary">Уключана / Дадаваць субцітры да выклікаў, відэа і да іншых мультымедыя</string>
   <string name="location_data_sharing_updates_purpose">Спасылка на абнаўленні аб тым, як праграмы дзеляцца данымі аб геалакацыі.</string>
@@ -14696,7 +14695,6 @@ Xiaomi нястомна стварае цудоўныя прадукты па с
   <string name="privacy_sources_summary">Дазволы, налады</string>
   <string name="privacy_sources_title">Налады прыватнасці</string>
   <string name="process">Апрацаваць</string>
-  <string name="process_kernel_label">АС Android</string>
   <string name="provide_current_sim_pin">Увядзіце дзеючы PIN-код SIM-карты</string>
   <string name="provide_current_sim_pin_title">Увядзіце дзеючы PIN-код SIM-карты</string>
   <string name="provide_new_sim_pin_title">Новы PIN-код SIM-карты</string>

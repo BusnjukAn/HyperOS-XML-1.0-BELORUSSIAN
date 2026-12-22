@@ -1378,7 +1378,6 @@
   <string name="resource_canary_wait_for_heapdump_message">Фарміраванне дампа сістэмы...</string>
   <string name="searchview_clear_text_content_description">Ачысціць тэкст</string>
   <string name="searchview_navigation_content_description">Назад</string>
-  <string name="status_bar_notification_info_overflow">больш за 999</string>
   <string name="system_shortcuts_edit_city">Абярыце месцазнаходжанне</string>
   <string name="text_input_layout_default_error">Гэта памылка па змаўчанні</string>
   <string name="xiaomi_update_sdk_bytes_unit">%1$s Б</string>

@@ -2022,7 +2022,6 @@
   <string name="calendar_date_picker_a11y_next_month">Змяніць на наступны месяц</string>
   <string name="calendar_date_picker_a11y_prev_month">Змяніць на папярэдні месяц</string>
   <string name="date_and_time">Дата і час</string>
-  <string name="flatshow_page_no">%1$d</string>
   <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
   <string name="miuix_access_state_desc_unselected">Не абрана</string>
   <string name="miuix_appcompat_cloud_sync_tip_close">Закрыць</string>
@@ -2042,7 +2041,6 @@
   <string name="search_path_app_settings">Налады праграм</string>
   <string name="search_path_other_settings">Дадатковыя налады</string>
   <string name="search_path_system_app_settings">Налады сістэмных праграм</string>
-  <string name="send_to_index_contact">Адпраўлена %1$s з %2$s…</string>
   <string name="unselected_message">Неабранае паведамленне</string>
   <string name="vital_signs_data_high_bpm_multi" formatted="false">Высокі пульс, некалькі разоў за апошнюю гадзіну. Самы апошні: %1$d%–2$d вуд/хв. (%3$s–%4$s)</string>
 </resources>

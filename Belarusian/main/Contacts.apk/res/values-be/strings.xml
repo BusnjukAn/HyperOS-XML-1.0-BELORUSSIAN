@@ -1714,4 +1714,6 @@
   <string name="miuix_popup_show_description">Усплываючае акно</string>
   <string name="picker_reverse_selecting_contacts_text">Скасуецца выбар усяго…</string>
   <string name="picker_selecting_all_contacts_text">Выбар усяго…</string>
+  <string name="miuix_access_state_desc_unselected">Не абрана</string>
+  <string name="miuix_text_toolbar_select">Абярыце</string>
 </resources>

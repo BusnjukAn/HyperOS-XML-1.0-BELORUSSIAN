@@ -753,7 +753,7 @@
   <string name="pa_setting_privacy_revoke_error_message">Адбылася памылка сервера. Пачакайце хвіліну ці дзве і паспрабуйце яшчэ раз.</string>
   <string name="pa_setting_privacy_revoke_error_title">Не атрымалася адклікаць згоду</string>
   <string name="pa_setting_privacy_revoke_no_net_message">Ваша прылада павінна падлучыцца да сеткі, каб вы маглі адклікаць згоду. Праверце наладкі сеткі і паспрабуйце яшчэ раз.</string>
-  <string name="pa_setting_privacy_revoke_no_net_title">Не ўдалося падключыцца да сеткі</string>
+  <string name="pa_setting_privacy_revoke_no_net_title">Не ўдалося падлучыцца да сеткі</string>
   <string name="pa_setting_privacy_revoke_positive">Зразумела</string>
   <string name="pa_setting_privacy_third_parties">Палажэнне аб перадачы дадзеных трэцім асобам</string>
   <string name="pa_setting_privacy_view_priv">Прагледзець палітыку прыватнасцi</string>
@@ -854,7 +854,7 @@
   <string name="pa_shopping_widget_full_bottom_desc">Усе тавары</string>
   <string name="pa_shopping_widget_full_title_desc">Зэканомце %s CNY на гэтым</string>
   <string name="pa_shopping_widget_no_cta_content_desc">Націсніце, каб дазволіць выкарыстанне Пакупак</string>
-  <string name="pa_shopping_widget_no_network_content_desc">Немагчыма падключыцца да сеткі</string>
+  <string name="pa_shopping_widget_no_network_content_desc">Немагчыма падлучыцца да сеткі</string>
   <string name="pa_shopping_widget_no_privacy_content_desc">Націсніце \"Дазволіць прыватнасць\", каб выкарыстоўваць віджэт \"Прапанова пакупак\"</string>
   <string name="pa_shopping_widget_no_setting_content_desc">Налады</string>
   <string name="pa_shopping_widget_title">Пакупкі</string>
@@ -1279,7 +1279,7 @@
   <string name="pa_comm_install_weather_text">Падрабязнае надвор\'е</string>
   <string name="pa_comm_me">Я</string>
   <string name="pa_comm_miai_not_open_use">Прапановы Xiaomi AI не ўключаны</string>
-  <string name="pa_comm_net_not_connected">Сетка не падключана</string>
+  <string name="pa_comm_net_not_connected">Сетка не падлучана</string>
   <string name="pa_comm_open">Уключыць</string>
   <string name="pa_comm_open_miai">Уключыць \"%s\"</string>
   <string name="pa_comm_please_install_alipay">Усталюйце Alipay, каб выкарыстоўваць \"%s\".</string>
@@ -1333,22 +1333,22 @@
   <string name="pa_feature_dialog_app_update_title">Даступна абнаўленне</string>
   <string name="pa_feature_dialog_app_upgrade_message_template">Абнавіце %1$s, каб выкарыстоўваць %2$s.</string>
   <string name="pa_feature_dialog_app_upgrade_title">Абнавіць</string>
-  <string name="pa_feature_dialog_bluetooth_agree">Дазвольце праграме падключацца да прылад паблізу і выберыце \"Заўсёды дазваляць\"</string>
-  <string name="pa_feature_dialog_bluetooth_message">Дазвольце прапановам Xiaomi AI падключацца да прылад паблізу праз Bluetooth у наладах. Для лепшых вынікаў выберыце \"Заўсёды дазваляць\".</string>
+  <string name="pa_feature_dialog_bluetooth_agree">Дазвольце праграме падлучацца да прылад паблізу і выберыце \"Заўсёды дазваляць\"</string>
+  <string name="pa_feature_dialog_bluetooth_message">Дазвольце прапановам Xiaomi AI падлучацца да прылад паблізу праз Bluetooth у наладах. Для лепшых вынікаў выберыце \"Заўсёды дазваляць\".</string>
   <string name="pa_feature_dialog_bluetooth_title">Патрабуюцца дазволы</string>
   <string name="pa_feature_dialog_calendar_agree">Дазвольце доступ да календара і выберыце \"Заўсёды дазваляць\"</string>
   <string name="pa_feature_dialog_calendar_message">Дазвольце прапановам Xiaomi AI доступ да календара ў наладах. Для лепшых вынікаў выберыце \"Заўсёды дазваляць\".</string>
   <string name="pa_feature_dialog_calendar_title">Патрабуюцца дазволы</string>
   <string name="pa_feature_dialog_location_message">Дазвольце прапановам Xiaomi AI доступ да вашага месцазнаходжання ў наладах. Для лепшых вынікаў выберыце \"Заўсёды дазваляць\".</string>
   <string name="pa_feature_dialog_location_title">Патрабуюцца дазволы</string>
-  <string name="pa_feature_dialog_notification_agree">Дазвольце праграме падключацца да прылад паблізу і выберыце \"Заўсёды дазваляць\"</string>
+  <string name="pa_feature_dialog_notification_agree">Дазвольце праграме падлучацца да прылад паблізу і выберыце \"Заўсёды дазваляць\"</string>
   <string name="pa_feature_dialog_notification_message">Дазвольце прапановам Xiaomi AI адпраўляць апавяшчэнні ў наладах.</string>
   <string name="pa_feature_dialog_notification_title">Патрабуюцца дазволы</string>
   <string name="pa_feature_dialog_op_gps_service_message">Прапановам Xiaomi AI патрабуецца доступ да вашага месцазнаходжання для прадастаўлення поўнага спектру паслуг. Вы можаце даць гэты дазвол у наладах.</string>
   <string name="pa_feature_dialog_op_gps_service_title">Уключыць службы геалакацыі</string>
   <string name="pa_feature_hint_apk_update_bubble_text">Абнавіце прапановы Xiaomi AI да апошняй версіі</string>
   <string name="pa_feature_hint_lack_background_location_permission">Дазвольце праграме доступ да месцазнаходжання ў фонавым рэжыме і выберыце \"Заўсёды дазваляць\"</string>
-  <string name="pa_feature_hint_lack_bluetooth_permission">Дазвольце праграме падключацца да прылад паблізу для выкарыстання функцый паркоўкі</string>
+  <string name="pa_feature_hint_lack_bluetooth_permission">Дазвольце праграме падлучацца да прылад паблізу для выкарыстання функцый паркоўкі</string>
   <string name="pa_feature_hint_lack_calendar_permission">Дазвольце праграме доступ да календара і выберыце \"Заўсёды дазваляць\"</string>
   <string name="pa_feature_hint_lack_location_permission">Дазвольце праграме доступ да вашага месцазнаходжання і выберыце \"Заўсёды дазваляць\"</string>
   <string name="pa_feature_hint_lack_xiaomi_voice_permission">Дазвольце прапановам Xiaomi AI доступ да галасавога памочніка Xiaomi AI</string>
@@ -1425,7 +1425,7 @@
   <string name="pa_feature_setting_aireco_privacy_management">Канфідэнцыяльнасць</string>
   <string name="pa_feature_setting_aireco_problem_feedback">Зваротная сувязь</string>
   <string name="pa_feature_setting_video_guide_description">Уводнае відэа пра прапановы Xiaomi AI</string>
-  <string name="pa_network_request_failure">Калі ласка, праверце падключэнне да сеткі</string>
+  <string name="pa_network_request_failure">Калі ласка, праверце падлучэнне да сеткі</string>
   <string name="pa_page_anniversary_action_birthday_edit_subtitle">Атрымлівайце напаміны пра дні нараджэння і гадавіны</string>
   <string name="pa_page_anniversary_action_birthday_edit_title">Рэдагаваць</string>
   <string name="pa_page_anniversary_title">Гадавіны</string>
@@ -2080,7 +2080,7 @@
   <string name="pa_picker_search_result_empty_summary">Паспрабуйце пашукаць што-небудзь іншае</string>
   <string name="pa_picker_search_result_empty_title">Вынікі не знойдзены</string>
   <string name="pa_picker_search_result_type_service_direct">Прамы сэрвіс</string>
-  <string name="pa_sports_widget_no_network_tip">Не ўдаецца падключыцца да сеткі</string>
+  <string name="pa_sports_widget_no_network_tip">Не ўдаецца падлучыцца да сеткі</string>
   <string name="pa_stack_accessibility_collapse_action">Закрыць</string>
   <string name="pa_stack_accessibility_expand_page_title">Старонка разгорнутага стэка</string>
   <string name="pa_stack_btn_add">Дадаць віджэт</string>
@@ -2112,4 +2112,5 @@
   <string name="pa_widget_menu_expand_stack">Разгарнуць групу</string>
   <string name="pa_widget_menu_remove_card_in_stack">Выдаліць віджэт</string>
   <string name="pa_widget_menu_remove_stack">Выдаліць групу</string>
+  <string name="pa_picker_detail_widget_provider_not_found">Гэты віджэт недаступны ў бягучай версіі праграмы. Абнавіце праграму і паспрабуйце зноў.</string>
 </resources>

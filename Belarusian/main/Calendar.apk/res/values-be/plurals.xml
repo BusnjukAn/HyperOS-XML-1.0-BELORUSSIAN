@@ -555,4 +555,8 @@
         <item quantity="few">гады</item>
         <item quantity="one">год</item>
     </plurals>
+	<plurals name="minute">
+        <item quantity="other">%1$s хв.</item>
+        <item quantity="one">%1$s хв.</item>
+    </plurals>
 </resources>

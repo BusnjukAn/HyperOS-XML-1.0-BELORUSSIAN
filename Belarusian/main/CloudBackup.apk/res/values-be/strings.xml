@@ -861,4 +861,23 @@
   <string name="toast_restore_unavailable_during_backup">Не атрымліваецца аднавіць дадзеныя падчас рэзервовага капіявання. Паўтарыце спробу пасля завяршэння.</string>
   <string name="toast_system_settings_locked">Гэта опцыя ўключана па змаўчанні і не можа быць выключана ўручную</string>
   <string name="view_detail">Падрабязней</string>
+  <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
+  <string name="micloud_cloud_syncing_mobile_with_done">Сінхранізацыя %1$s праз мабільную сетку, выканана: %2$s</string>
+  <string name="micloud_cloud_syncing_with_done">Сінхранізацыя %1$s, выканана: %2$s</string>
+  <string name="micloud_cloud_tip_cloud_space_full">Сінхранізацыя прыпынена. Воблачнае сховішча запоўнена.</string>
+  <string name="micloud_cloud_tip_cloud_space_low">Воблачнае сховішча амаль запоўнена. Павялічце аб\'ём сховішча.</string>
+  <string name="micloud_cloud_tip_cta_unauthorized">Патрабуецца доступ да сеткі</string>
+  <string name="micloud_cloud_tip_local_space_low">Сінхранізацыя прыпынена. Недастаткова месца на прыладзе.</string>
+  <string name="micloud_cloud_tip_no_storage_permission">Патрабуюцца абавязковыя дазволы</string>
+  <string name="micloud_cloud_tip_not_enabled">Уключыце сінхранізацыю з воблакам для аўтаматычнага рэзервовага капіявання дадзеных</string>
+  <string name="micloud_cloud_tip_paused_battery_low">Сінхранізацыя прыпынена. Нізкі ўзровень зарада батарэi.</string>
+  <string name="micloud_cloud_tip_paused_manual">Сінхранізацыя прыпыненая ўручную. Націсніце, каб аднавіць.</string>
+  <string name="micloud_cloud_tip_paused_no_network">Сінхранізацыя прыпынена. Не ўдалося падлучыцца да сеткі.</string>
+  <string name="micloud_cloud_tip_paused_thermal">Сінхранізацыя прыпынена. Прылада перагрэлася.</string>
+  <string name="micloud_cloud_tip_paused_wlan_only_china">Сінхранізацыя прыпынена. Падлучыцеся да сеткі Wi-Fi, каб працягнуць.</string>
+  <string name="micloud_cloud_tip_preparing">Падрыхтоўка да сінхранізацыі…</string>
+  <string name="micloud_cloud_tip_synced">Усе элементы сінхранізаваныя</string>
+  <string name="micloud_cloud_tip_syncing">Выкананне рэзервовага капіявання…</string>
+  <string name="micloud_cloud_tip_syncing_mobile">Выкананне рэзервовага капіявання праз мабільную сетку…</string>
+  <string name="micloud_cloud_tip_write_error">Сінхранізацыя прыпынена. Перазапусціце праграму, каб працягнуць.</string>
 </resources>

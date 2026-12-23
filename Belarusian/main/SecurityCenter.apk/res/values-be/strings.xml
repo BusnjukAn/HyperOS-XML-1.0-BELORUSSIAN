@@ -8991,4 +8991,15 @@ Xiaomi Gaming Cooler"</string>
   <string name="virtual_reject_notice_title_phonestate">Доступ да інфармацыі аб прыладзе праграмы %1$s</string>
   <string name="virtual_reject_notice_title_sms">Доступ да паведамленняў праграмы %1$s</string>
   <string name="write_calllog_consent_title">Дазволіць %1$s рэдагаваць гісторыю выклікаў?</string>
+  <string name="blocklist_opt_in_agree">Дазволіць</string>
+  <string name="blocklist_opt_in_data_notice">Гэтыя дадзеныя выкарыстоўваюцца і апрацоўваюцца толькі на дадзенай прыладзе</string>
+  <string name="blocklist_opt_in_deny">Забараніць</string>
+  <string name="blocklist_opt_in_description">Для блакавання спам-выклікаў і паведамленняў гэтаму сэрвісу патрабуюцца паказаныя ніжэй дазволы. Вы можаце адключыць іх у любы момант у наладах \"Чорнага спісу\".</string>
+  <string name="blocklist_opt_in_perm_call_log">Гісторыя выклікаў</string>
+  <string name="blocklist_opt_in_perm_call_log_desc">Для адлюстравання запісаў аб заблакаваных выкліках і кіравання імі</string>
+  <string name="blocklist_opt_in_perm_contacts">Кантакты</string>
+  <string name="blocklist_opt_in_perm_contacts_desc">Для распазнання кантактаў (каб не блакаваць іх выклікі і паведамленні), адлюстравання імёнаў кантактаў побач з заблакаванымі запісамі, а таксама для дадання кантактаў у \"Чорны спіс\" або спіс выключэнняў</string>
+  <string name="blocklist_opt_in_perm_phone">Тэлефон</string>
+  <string name="blocklist_opt_in_perm_phone_desc">Для здзяйснення выклікаў непасрэдна з гісторыі выклікаў, \"Чорнага спісу\" ці спісу выключэнняў</string>
+  <string name="blocklist_opt_in_title">Патрабуюцца дазволы</string>
 </resources>

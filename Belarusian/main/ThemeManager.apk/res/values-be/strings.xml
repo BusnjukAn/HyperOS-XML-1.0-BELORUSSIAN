@@ -2941,4 +2941,5 @@
   <string name="tips_facelogin_for_ai_mate">Патрабуюцца дадзеныя твару</string>
   <string name="tips_oversize_for_ai_mate">Увядзіце не больш за %d сімвалаў</string>
   <string name="toast_sharing_limit_reached">Сёння больш нельга дзяліцца</string>
+  <string name="miui_clock_pad_exclusive_b_format_month_day">d.M</string>
 </resources>

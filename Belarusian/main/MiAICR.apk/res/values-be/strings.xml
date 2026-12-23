@@ -1461,4 +1461,27 @@
   <string name="toast_perception_disabled">Гэта функцыя распазнавання выключана</string>
   <string name="copy_direct_app_upgrade">Абнавіць</string>
   <string name="copy_direct_link_target_baidu">Скапіюйце URL-адрас Baidu ў браўзеры</string>
+   <string name="aiSearch_stFace_analyzing_alert">Распазнаванне твараў. Пры выхадзе з гэтай старонкі працэс будзе прыпынены.</string>
+  <string name="aiSearch_stFace_dialog_analyze_block_done">Зразумела</string>
+  <string name="aiSearch_stFace_dialog_analyze_block_sub_title">Фотаздымкі спампоўваюцца з воблака. Паспрабуйце яшчэ раз, калі спампоўка завершыцца.</string>
+  <string name="aiSearch_stFace_dialog_analyze_block_title">Немагчыма пачаць упарадкаванне</string>
+  <string name="aiSearch_stFace_dialog_cancel">Скасаваць</string>
+  <string name="aiSearch_stFace_dialog_confirm">Пачаць</string>
+  <string name="aiSearch_stFace_dialog_start_analyze_hint">Выключыце экран і зарадзіце прыладу, каб паскорыць парадкаванне</string>
+  <string name="aiSearch_stFace_dialog_start_analyze_sub_title">Не пакідайце гэтую старонку падчас распазнання твару - у адваротным выпадку працэс будзе прыпынены. Прылада можа крыху нагрэцца, а выдатак зарада батарэі - павялічыцца.</string>
+  <string name="aiSearch_stFace_dialog_start_analyze_title">Пачаць зараз?</string>
+  <string name="cognition_os2_permission_default_desc_activityRecognition">Для вызначэння фізічнай актыўнасці, прадастаўлення кантэксна-залежных функцый і адпаведных інтэлектуальных сэрвісаў</string>
+  <string name="copy_direct_action_lite_taobao">Адкрыць у Taobao Special Edition</string>
+  <string name="copy_direct_lite_taobao_share_content">Выдатныя прапановы па нізкіх коштах</string>
+  <string name="settings_ability_create_contact_summary">Вашы кантакты будуць выкарыстоўвацца для пошуку дублікатаў. Дадзеныя не будуць загружацца ў воблака ці захоўвацца.</string>
+  <string name="settings_ability_create_schedule_ai">Створана з дапамогай AI</string>
+  <string name="settings_ability_create_schedule_summary">Загрузіце скапіяваныя дадзеныя ў воблака для вымання падзей. Вашы дадзеныя не будуць захоўвацца ў воблаку.</string>
+  <string name="settings_data_share_dialog_agree">Згодзен</string>
+  <string name="settings_data_share_dialog_content">Для прадастаўлення больш дакладных персаналізаваных рэкамендацый функцыя \"Рэкамендацыі Mi AI\" (Mi AI suggestions) звяртаецца да API іншых распрацоўнікаў - напрыклад, у такіх сцэнарах, як рух у паездках або пошук устаноў грамадскага харчавання. З вашага дазволу \"Рэкамендацыі Mi AI\" будуць перадаваць іншым распрацоўнікам неабходныя для працы функцыі дадзеныя: звесткі аб месцазнаходжанні, часта выкарыстоўваюцца параметры прылады і інфармацыю, звязаную з вашымі штодзённымі паездкамі. Падрабязней пра катэгорыі перадаваных дадзеных, правілы іх апрацоўкі і іншых распрацоўніках можна даведацца ў &lt;a href=\"%1$s\"&gt;Заяве аб перадачы дадзеных у рамках \"Рэкамендацый Mi AI\"&lt;/a&gt;.&lt;br/&gt; прыбыцця, вашых звычках у паездках і звесткі аб заказах, каб прапаноўваць рэкамендацыі, якія адпавядаюць вашым патрэбам.</string>
+  <string name="settings_data_share_dialog_disagree">Не згодны</string>
+  <string name="settings_data_share_dialog_title">Заява аб перадачы дадзеных у рамках \"Рэкамендацый Mi AI\"</string>
+  <string name="settings_feedback_summary">Водгукі і скаргі</string>
+  <string name="settings_feedback_title">Водгукі</string>
+  <string name="settings_registration_information_detail_subtitle">Рэгістрацыя мадэлі</string>
+  <string name="settings_registration_information_title">Рэгістрацыйныя дадзеныя</string>
 </resources>

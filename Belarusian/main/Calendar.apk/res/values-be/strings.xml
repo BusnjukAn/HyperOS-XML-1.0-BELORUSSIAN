@@ -1848,5 +1848,6 @@
   <string name="edit_event_reminder_summary_am">У гэтую раніцу ў %1$s</string>
   <string name="edit_event_reminder_summary_pm">У гэты дзень у другой палове дня ў %1$s</string>
   <string name="miuix_access_state_desc_unselected">Не абрана</string>
-  <string name="miuix_popup_show_description">Усплывальнае акно</string>
+  <string name="miuix_popup_show_description">Усплываючае акно</string>
+  <string name="countdown_hour_minute">Засталося %1$s %2$s</string>
 </resources>

@@ -415,4 +415,23 @@
         <item quantity="few">Каб працягнуць, увядзіце код пацверджання, адпраўлены на %6$d прылады, уключаючы %1$s, %2$s, %3$s, %4$s и %5$s</item>
         <item quantity="one">Каб працягнуць, увядзіце код пацверджання, адпраўлены на %6$d прыладу, уключаючы %1$s, %2$s, %3$s, %4$s и %5$s.</item>
     </plurals>
+	<plurals name="micloud_cloud_done_password"> 
+        <item quantity="other">%d элементаў</item> 
+        <item quantity="one">%d элемент</item> 
+        <item quantity="few">%d элемента</item> 
+	</plurals> 
+	<plurals name="micloud_cloud_syncing_mobile_password"> 
+        <item quantity="other">Сінхранізацыя %d пароляў праз мабільную сетку…</item> 
+        <item quantity="one">Сінхранізацыя %d пароля праз мабільную сетку…</item> 
+	</plurals> 
+	<plurals name="micloud_cloud_syncing_password"> 
+        <item quantity="other">Сінхранізацыя %d пароляў…</item> 
+        <item quantity="one">Сінхранізацыя %d пароля…</item> 
+	</plurals> 
+    <plurals name="micloud_cloud_unsynced_password"> 
+        <item quantity="other">%d пароляў</item> 
+        <item quantity="one">%d пароль</item> 
+        <item quantity="few">%d пароля</item> 
+	</plurals>
+
 </resources>

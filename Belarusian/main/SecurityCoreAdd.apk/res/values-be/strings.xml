@@ -1651,7 +1651,7 @@
   <string name="freeform_guide_swipe_up_into_split_summary_pad">Правядзіце пальцам уверх ад ніжняй часткі праграмы да верхняга левага вугла, каб адкрыць рэжым падзеленага экрана.\nПравядзіце пальцам уверх ад ніжняй часткі камбінацыі падзеленага экрана да верхняга левага вугла, каб адкрыць некалькі вокнаў.</string>
   <string name="freeform_guide_swipe_up_into_split_title">Правядзіце пальцам уверх, каб адкрыць падзелены экран</string>
   <string name="gesture_shortcut_ai_memory_intro_1">Пра памяць Xiaomi Hyper XiaoAi</string>
-  <string name="gesture_shortcut_ai_memory_intro_2">&lt;Data&gt;Распазнавайце змесціва экрана і запамінайце важную інфармацыю з дапамогай функцыі памяці Xiaomi Hyper XiaoAi. &lt;font color=%1$s&gt;&lt;a href=%2$s&gt;Даведацца больш&lt;/a&gt;&lt;/font&gt;&lt;/Data&gt;</string>
+  <string name="gesture_shortcut_ai_memory_intro_2"><Data>Распазнавайце змесціва экрана і запамінайце важную інфармацыю з дапамогай функцыі памяці Xiaomi Hyper XiaoAi. &lt;font color=%1$s>&lt;a href=%2$s>Даведацца больш&lt;/a>&lt;/font></Data></string>
   <string name="gesture_to_move_window">Перамяшчайце вокны па гарызанталі трыма пальцамі</string>
   <string name="gesture_to_overview">Агляд</string>
   <string name="launch_wallet_non_nfc_summary">Аплата з дапамогай Google Кашалька</string>
@@ -1678,5 +1678,6 @@
   <string name="stylus_slide_summary">Калі вы выключыце гэтую функцыю, вы не зможаце слізгаць уверх ці ўніз па стілусу, каб наладзіць таўшчыню пэндзля або перагарнуць старонкі.</string>
   <string name="stylus_slide_title">Без перамяшчэння</string>
   <string name="three_fingers_slide_horizontally_move_window">Калі пры выкарыстанні камбінацыі падзеленага экрана вокны выходзяць за межы экрана, правядзіце трыма пальцамі па гарызанталі, каб перамясціць іх.</string>
-  <string name="wallet_nfc_guide_html">&lt;Data&gt;Усталюйце кашалёк па змаўчанні ў &lt;font color=%1$s&gt;&lt;a href=%2$s&gt;Налады &gt; Дадатковыя параметры падключэння &gt; NFC &gt; Абярыце карту па змаўчанні&lt;/a&gt;&lt;/font&gt;&lt;/Data&gt;</string>
+  <string name="wallet_nfc_guide_html"><Data>Усталюйце кашалёк па змаўчанні ў &lt;font color=%1$s>&lt;a href=%2$s>Налады > Налады падлучэнняў > NFC > Абярыце карту па змаўчанні&lt;/a>&lt;/font></Data></string>
+  <string name="second_space_has_notification">Новыя апавяшчэнні ў \"Другой прасторы\"</string>
 </resources>

@@ -2016,4 +2016,8 @@
         <item quantity="one">Засталася %1$d спроба</item>
         <item quantity="few">Засталося %1$d спробы</item>
     </plurals>
+	<plurals name="first_aid_card_kadun_summary4"> 
+        <item quantity="other">Для %1$d праграм уключаны спецыяльныя магчымасці, што можа запаволіць працу прылады</item> 
+        <item quantity="one">Для %1$d праграмы ўключаны спецыяльныя магчымасці, што можа запаволіць працу прылады</item> 
+    </plurals>
 </resources>

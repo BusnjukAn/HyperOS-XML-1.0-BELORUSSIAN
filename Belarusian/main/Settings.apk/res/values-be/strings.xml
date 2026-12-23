@@ -3874,7 +3874,7 @@
   <string name="gesture_title_recent_apps">Прагляд нядаўніх праграм</string>
   <string name="gesture_title_switch_apps">Пераключэнне праграм</string>
   <string name="gesture_to_split_screen">Жэсты</string>
-  <string name="gesture_wakeup_summary">Уключэнне і выключэнне экрана падвойным націскам. Працуе толькі калі прымяняюцца прадусталяваныя тэмы.</string>
+  <string name="gesture_wakeup_summary">Працуе толькі пры выкарыстанні тэмы \"Па змаўчанні\" або \"Бязмежная\"</string>
   <string name="gesture_wakeup_title">Падвойны націск</string>
   <string name="getConfiguredNetworks">Канфігурацыя сетак</string>
   <string name="getConnectionInfo">Інфармацыя пра падлучэнне</string>
@@ -7162,8 +7162,9 @@
   <string name="resetting_internet_text">Налады інтэрнэту скідваюцца…</string>
   <string name="resetting_second_space_passwd">Задаць новы пароль другой прасторы</string>
   <string name="resident_timezone_summary">Другі гадзіннік</string>
-  <string name="resolution_fhd_summary" formatted="false">%d×%d (эканомія зарада)</string>
-  <string name="resolution_qhd_summary" formatted="false">%d×%d (падвышэнне выразнасці)</string>
+  <string name="resolution_qhd">2K WQHD+</string>
+  <string name="resolution_fhd_summary">%1$d × %2$d (эканомія зарада)</string>
+  <string name="resolution_qhd_summary">%1$d × %2$d (падвышэнне выразнасці)</string>
   <string name="resolution_sub_title">Пры пераключэнні раздзяляльнасцi сiстэма можа зачыняць праграмы, якія працуюць у фонавым рэжыме</string>
   <string name="resolver_settings_label">Сартаванне</string>
   <string name="restore_default_apn">Аднаўленне параметраў APN па змаўчанні</string>
@@ -7263,7 +7264,7 @@
   <string name="saturday_short">Суб</string>
   <string name="saturday_shortest">С</string>
   <string name="save">Захаваць</string>
-  <string name="save_battery_mode">Эканомія зарада з WQHD+</string>
+  <string name="save_battery_mode">Разумная эканомія зарада (2K)</string>
   <string name="save_battery_mode_summary">Аўтаматычнае пераключэнне раздзяляльнасцi для эканоміі зарада</string>
   <string name="saved_network">Захавана%1$s</string>
   <string name="saved_wifi">Кіраванне захаванымі сеткамі</string>
@@ -9791,7 +9792,7 @@
   <string name="wait_for_debugger_summary">Праграма, якая адладжваеца, будзе чакаць адладжвальніка перад запускам</string>
   <string name="wake_suppression_summary">Усе жэсты працуюць, але прылада можа рэагаваць на выпадковыя дотыкi паблізу краёў экрана</string>
   <string name="wake_suppression_title">Маленькая вобласць</string>
-  <string name="wakeup_and_sleep_settings_category_name">Налады экрана блакавання</string>
+  <string name="wakeup_and_sleep_settings_category_name">Уключэнне і выключэнне экрана</string>
   <string name="wakeup_for_keyguard_notification_title">Абуджаць экран пры атрыманні апавяшчэнняў</string>
   <string name="wallet_header_title">Кашалёк і плацяжы</string>
   <string name="wallet_reset">Вы можаце выдаліць свае банкаўскія карты, праязныя і пропускi толькі ў Xiaomi кашальку. Адкрыць Xiaomi кашалёк?</string>
@@ -10888,11 +10889,11 @@
   <string name="display_notification_icon_7">%d абразкоў</string>
   <string name="title_show_notification_icon_count">Колькасць адлюстроўваемых абразкоў апавяшчэнняў</string>
   <string name="small_window_not_support_add_data_toast">Немагчыма запісваць дадзеныя ў плаваючых вокнах. Пераключыцеся ў поўнаэкранны рэжым і паспрабуйце яшчэ раз.</string>
-  <string name="gesture_wakeup_summary_2">Уключэнне і выключэнне экрана падвойным націскам. Працуе толькі з Класічнай тэмай.</string>
+  <string name="gesture_wakeup_summary_2">Працуе толькі пры выкарыстанні тэмы \"Па змаўчанні\"</string>
   <string name="wireless_display">Бесправадны дысплей</string>
-  <string name="lyra_account_ap_summary_v2">Змешчаным паблізу планшэтам і кампутарам, якія ўвайшлі ў той жа акаўнт, можна наўпрост выкарыстоўваць сетку вашага тэлефона.</string>
+  <string name="lyra_account_ap_summary_v2">Змешчаным паблізу тэлефонам, планшэтам і кампутарам, якія ўвайшлі ў той жа акаўнт, можна наўпрост выкарыстоўваць сетку вашага тэлефона.</string>
   <string name="lyra_account_ap_title_v2">Агульнае падлучэнне</string>
-  <string name="lyra_auto_connect_summary_v2">Змешчаным паблізу планшэтам і кампутарам, якія ўвайшлі ў той жа акаўнт, можна аўтаматычна выкарыстоўваць сетку вашага тэлефона пры адсутнасці інтэрнэту.</string>
+  <string name="lyra_auto_connect_summary_v2">Змешчаным паблізу тэлефонам, планшэтам і кампутарам, якія ўвайшлі ў той жа акаўнт, можна аўтаматычна выкарыстоўваць сетку вашага тэлефона пры адсутнасці інтэрнэту.</string>
   <string name="lyra_auto_connect_title_v2">Дзяліцца аўтаматычна</string>
   <string name="satellite_call_assistant">Налады выкліку</string>
   <string name="satellite_network_title">Функцыі спадарожнікавага выкліку</string>
@@ -12176,7 +12177,7 @@ Xiaomi нястомна стварае цудоўныя прадукты па с
   <string name="photography_handle_low_battery_notify_title">Абнаўленне прашыўкі ручкі камеры</string>
   <string name="bt_button_state_close">Выключаны</string>
   <string name="bt_button_state_open">Уключаны</string>
-  <string name="lock_screen_shortcuts_subtitle">Дзейнічае толькі пры выкарыстанні тэмы \"Класічная\" ці \"Бязмежнасць\"</string>
+  <string name="lock_screen_shortcuts_subtitle">Дзейнічае толькі пры выкарыстанні тэмы \"Па змаўчанні\" ці \"Бязмежнасць\"</string>
   <string name="lock_screen_shortcuts_title">Наладзіць цэтлікі</string>
   <string name="bluetooth_xpan_devoption_description">Пашыраная персанальная сетка</string>
   <string name="ciwlan_channel_name">Галасавая сувязь па мабільным Інтэрнеце</string>
@@ -15264,4 +15265,48 @@ Xiaomi нястомна стварае цудоўныя прадукты па с
   <string name="zen_schedule_rule_change_metadata_hint_text">Шаблон: {action:add|update|delete|toggle, name:string, startHour:0-23, startMinute:0-59, endHour:0-23, endMinute:0-59, days:[int 1-7](1=Sun..7=Sat), enabled:bool}. Ідэнтыфікатар правіла, якое змяняецца, перадаецца праз itemizationKeys (для дадання не патрабуецца). Усе палі абавязковыя для любога дзеяння; палі, якія не змяняюцца, трэба перадаваць з іх бягучымі значэннямі.</string>
   <string name="zen_schedule_rule_hint_text">Масіў JSON з раскладамі правіл. Кадаванне days: 1=Sun, 2=Mon, 3=Tue, 4=Wed, 5=Thu, 6=Fri, 7=Sat. Пусты масіў [] — калі правілаў няма.</string>
   <string name="zen_settings_description">Старонка налад рэжыму \"Не турбаваць\" для кіравання галоўным пераключальнікам, рэжымам толькі на экране блакавання, дазволенымі выклікаючымі і абвесткамі пра паўторныя званкі. Дадатковыя налады рэжыму \"Не турбаваць\" дзейнічаюць толькі калі ён уключаны.</string>
+  <string name="ai_notification_settings_nas">Зводка апавяшчэнняў</string>
+  <string name="cc_code">Ідэнтыфікатар выдалення</string>
+  <string name="cc_duration">Працягласць</string>
+  <string name="cc_end_time">Час завяршэння</string>
+  <string name="cc_group_clear">2. Падрабязнасці выдалення</string>
+  <string name="cc_group_device">1. Інфармацыя пра прыладу</string>
+  <string name="cc_method">Метад выдалення</string>
+  <string name="cc_method_block_erase">Блокавае сціранне</string>
+  <string name="cc_method_overwrite">Перазапіс дадзеных</string>
+  <string name="cc_model">Мадэль прылады</string>
+  <string name="cc_qr_content_description">QR-код. Змесціва: %1$s</string>
+  <string name="cc_result">Вынік</string>
+  <string name="cc_result_fail">Няўдала</string>
+  <string name="cc_result_pass">Паспяхова</string>
+  <string name="cc_scope">Дадзеныя выдалены</string>
+  <string name="cc_scope_all_userdata">Усе карыстальніцкія дадзеныя</string>
+  <string name="cc_serial">Серыйны нумар</string>
+  <string name="cc_start_time">Час пачатку</string>
+  <string name="cc_storage">Ёмістасць сховішча</string>
+  <string name="clear_credentials_title">Запіс пра выдаленне дадзеных</string>
+  <string name="clear_felica_data">Выдаліць дадзеныя для сэрвісаў Osaifu-keitai</string>
+  <string name="credman_third_party_confirmation_message">"Крыніцу гэтага мэнэджара ўліковых дадзеных немагчыма праверыць; ён можа ўяўляць пагрозу бяспецы. Будзьце ўважлівыя пры выбары."</string>
+  <string name="credman_third_party_confirmation_title">Выкарыстоўваць старонні мэнэджар уліковых дадзеных?</string>
+  <string name="credman_turn_off_all_confirmation_message">"Вашы паролі, ключы доступу і іншая захаваная інфармацыя не будуць запаўняцца аўтаматычна пры ўваходзе ў сістэму."</string>
+  <string name="credman_turn_off_all_confirmation_title">Адключыць усе сэрвісы?</string>
+  <string name="gesture_double_tap_desktop_sleep_summary">Працуе, толькі калі для працоўнага стала выбраны рэжым \"Класічны\" або \"З меню праграм\"</string>
+  <string name="gesture_double_tap_desktop_sleep_title">Двойчы націсніце на пустым месцы працоўнага стала, каб выключыць экран</string>
+  <string name="lock_screen_shortcuts_subtitle_2">Дзейнічае толькі пры выкарыстанні тэмы \"Па змаўчанні\"</string>
+  <string name="master_clear_apply_step_2_deep_erase">"Гэта прывядзе да поўнага і незваротнага выдалення ўсіх дадзеных з памяці тэлефона. Працэс займае %1$d–%2$d хвілін. Пераканайцеся, што тэлефон дастаткова зараджаны, і не выключайце яго падчас выканання гэтай аперацыі."</string>
+  <string name="master_clear_battery_low_message">Узровень зарада батарэi ніжэйшы за %1$s. Зарадзіце прыладу перад выдаленнем дадзеных, каб пазбегнуць праблем з сістэмай у выпадку адключэння прылады падчас працэсу.</string>
+  <string name="master_clear_battery_low_title">Нізкі ўзровень зарада</string>
+  <string name="master_clear_deep_erase_checkbox">Поўнае выдаленне дадзеных: выдаленне ўсіх дадзеных непасрэдна з памяці прылады. Гэта зойме прыкладна %1$d–%2$d хвілін.</string>
+  <string name="master_clear_deep_erase_esim_wipe_cancel">Скасаваць</string>
+  <string name="master_clear_deep_erase_esim_wipe_info">Перад поўным выдаленнем дадзеных неабходна выдаліць усе дадзеныя eSIM. Каб аднавіць eSIM пазней, звярніцеся да свайго аператара сувязі.</string>
+  <string name="master_clear_deep_erase_esim_wipe_ok">Выдаліць</string>
+  <string name="master_clear_deep_erase_esim_wipe_title">Выдаліць дадзеныя eSIM?</string>
+  <string name="master_clear_deep_erase_wallet_reset">Перад поўным выдаленнем дадзеных неабходна выдаліць усе карты з Mi Кашалька. Сюды ўваходзяць транспартныя карты, карты Mi Pay, пропускі і ключы ад аўтамабіля.</string>
+  <string name="master_clear_deep_erase_wallet_reset_cancel_btn">Скасаваць</string>
+  <string name="master_clear_deep_erase_wallet_reset_ok_btn">Сцерці</string>
+  <string name="master_clear_deep_erase_wallet_reset_title">Сцерці карты з Mi Кашалька?</string>
+  <string name="mobile_signal_style_category_title">Iконкi сігналу для дзвюх SIM-карт</string>
+  <string name="mobile_signal_style_stacked_title">Адна над адной</string>
+  <string name="mobile_signal_style_tiled_title">Побач</string>
+  <string name="permission_disable_text">Абмежавана</string>
 </resources>

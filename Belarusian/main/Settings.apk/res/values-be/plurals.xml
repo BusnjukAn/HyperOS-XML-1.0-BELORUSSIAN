@@ -1077,4 +1077,16 @@
         <item quantity="other">Актывацыя экстранага выкліку праз %d сек.</item>
         <item quantity="one">Актывацыя экстранага выкліку праз %d сек.</item>
     </plurals>
+	<plurals name="cc_duration_hours">
+        <item quantity="other">%d г.</item>
+        <item quantity="one">%d г.</item>
+    </plurals>
+    <plurals name="cc_duration_minutes">
+        <item quantity="other">%d хв.</item>
+        <item quantity="one">%d хв.</item>
+    </plurals>
+    <plurals name="cc_duration_seconds">
+        <item quantity="other">%d сек.</item>
+        <item quantity="one">%d сек.</item>
+    </plurals>
 </resources>

@@ -749,4 +749,5 @@
   <string name="quick_settings_mishare_label">Абмен файламі</string>
   <string name="quick_settings_screenrecorder_label">Запіс экрана</string>
   <string name="third_launcher_workbench_forbidden">Іншыя працоўныя сталы не могуць атрымаць доступ да працоўнага стала</string>
+  <string name="app_volume_guide_message">Рэгулюйце гучнасць у розных праграмах</string>
 </resources>

@@ -4614,4 +4614,8 @@
   <string name="wifitrackerlib_wifi_security_eap_suiteb">WPA3-Enterprise 192-бітная шыфроўка</string>
   <string name="zen_modes_multiple_on_status">Уключана</string>
   <string name="zen_modes_multiple_on_title">Некалькі рэжымаў (%d)</string>
+  <string name="accessibility_stacked_mobile_content_description">%1$s, першы радок — %2$s, другі радок — %3$s</string>
+  <string name="guide_summarization_content">Атрымлівайце асноўныя звесткі з доўгіх размоў адным поглядам. Уключыце гэтую функцыю ў наладах.</string>
+  <string name="guide_summarization_title">Зводкі апавяшчэнняў гатовыя</string>
+  <string name="quick_settings_learning_mode_label">Рэжым навучання</string>
 </resources>

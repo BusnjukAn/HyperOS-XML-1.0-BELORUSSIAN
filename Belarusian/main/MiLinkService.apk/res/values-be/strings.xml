@@ -2375,4 +2375,19 @@
   <string name="window_card_pin_device_offline_subtitle_pc_from_pad">Пераканайцеся, што абедзве прылады знаходзяцца побач адна з адной, увайшлі ў адзін і той жа Xiaomi Акаўнт і на іх уключаны Bluetooth.</string>
   <string name="window_card_pin_device_offline_subtitle_remote_pc">%1$d. Пераканайцеся, што абедзве прылады знаходзяцца побач адна з адной, увайшлі ў адзін і той жа Xiaomi Акаўнт і на іх уключаны Bluetooth.\n%2$d. Акрамя таго, пераканайцеся, што на вашым камп\'ютары ўключана функцыя дыстанцыйнага кіравання праз Xiaomi PC Manager.</string>
   <string name="window_card_pin_device_offline_subtitle_remote_pc_from_pad">%1$d. Пераканайцеся, што абедзве прылады знаходзяцца побач адна з адной, увайшлі ў адзін і той жа Xiaomi Акаўнт і на іх уключаны Bluetooth.\n%2$d. Акрамя таго, пераканайцеся, што на вашым камп\'ютары ўключана функцыя дыстанцыйнага кіравання праз Xiaomi PC Manager.</string>
+  <string name="appcirculate_fragment_circulate_device_card_switch_title_1_os3">Уключыце Wi-Fi і Bluetooth</string>
+  <string name="appcirculate_fragment_circulate_device_card_switch_title_1_os3_global">Уключыце Wi-Fi і Bluetooth</string>
+  <string name="appcirculate_fragment_circulate_device_card_switch_title_2_os3">Уключыце Bluetooth</string>
+  <string name="appcirculate_fragment_circulate_device_card_switch_title_3_os3">Уключыце Wi-Fi</string>
+  <string name="appcirculate_fragment_circulate_device_card_switch_title_3_os3_global">Уключыце Wi-Fi</string>
+  <string name="camera_a11y_action_mute">Адключыць гук</string>
+  <string name="camera_a11y_action_unmute">Уключыць гук</string>
+  <string name="car_control_authority_not_granted">Падайце дазволы ў аўтамабілі</string>
+  <string name="circulate_tv_remote_connect_failed_title">Немагчыма падлучыцца</string>
+  <string name="circulate_tv_remote_connect_network_failed_tip">Пераканайцеся, што ваш тэлефон і тэлевізар падлучаны да адной сеткі Wi-Fi, а таксама што на маршрутызатары адключаны брандмаўэр або іншыя функцыі блакіроўкі.</string>
+  <string name="circulate_tv_remote_connecting">Падлучэнне…</string>
+  <string name="mis_dialog_cancel">Адмена</string>
+  <string name="mis_dialog_connect">Падлучыць</string>
+  <string name="mis_dialog_message">Пераканайцеся, што на экране аўтамабіля адлюстроўваецца той жа код</string>
+  <string name="mis_dialog_title">Падлучэнне да %1$s і кіраванне прыладай</string>
 </resources>

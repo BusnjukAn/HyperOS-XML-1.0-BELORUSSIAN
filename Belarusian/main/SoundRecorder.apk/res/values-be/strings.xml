@@ -1274,7 +1274,7 @@
   <string name="cta_os4_enable_ai_recognize_summary">Гэтая функцыя забяспечвае распазнаванне маўлення ASR, рэзюмэ і пераклад. Уключыць зараз?</string>
   <string name="cta_os4_enable_ai_recognize_title">Уключыць ШI-распазнаванне гаворкі?</string>
   <string name="cta_os4_net_summary">З дапамогай праграмы «Дыктафон» можна транскрыбаваць аўдыё, сінхранізаваць элементы з воблакам, а таксама абагульняць і перакладаць запісы. Для нармальнай працы гэтай праграмы неабходна падключэнне да Інтэрнэту.</string>
-  <string name="description_for_app_function">Выкарыстоўваецца для запісу аўдыё, выклікаў і нарад; падтрымлівае распазнанне ў рэальным часе, распазнанне размаўлялых, прагляд зместу для кожнага ўдзельніка, стварэнне інтэлектуальных зводак і пераклад на розныя мовы.</string>
+  <string name="description_for_app_function">Распазнаванне маўлення з дапамогай штучнага інтэлекту, якое ўключае транскрыпцыю ў рэжыме рэальнага часу, адрозненне прамоўцы, рэзюмэ і пераклад.</string>
   <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
   <string name="miuix_appcompat_cloud_sync_tip_close">Закрыць</string>
   <string name="miuix_popup_show_description">Усплывальнае акно</string>

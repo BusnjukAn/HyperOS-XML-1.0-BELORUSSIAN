@@ -182,7 +182,7 @@
   <string name="keybag_create_by_new_passcode_prompt">Гэты код доступу абараняе вашыя паролі, якія захоўваюцца ў воблаку. Вы не зможаце атрымаць да іх доступ, калі забудзецеся гэты код доступу.</string>
   <string name="keybag_create_by_screen_password_prompt">Гэты код доступу абараняе вашыя паролі, якія захоўваюцца ў воблаку. Увядзіце блакаванне экрана, каб усталяваць яго ў якасці коду доступу для дыспетчара пароляў.</string>
   <string name="keybag_dialog_cancel">Адмена</string>
-  <string name="keybag_dialog_ok">ОК</string>
+  <string name="keybag_dialog_ok">Зразумела</string>
   <string name="keybag_install_by_passcode_prompt">Гэты код доступу абараняе вашыя паролі, якія захоўваюцца ў воблаку. Вы ўжо ўсталявалі яго, калі ўключалі воблачную сінхранізацыю для дыспетчара пароляў.</string>
   <string name="keybag_password_check_screen_lock">Уключыць блакаванне экрана</string>
   <string name="keybag_password_checking_screen_lock">Праверка блакавання экрана...</string>
@@ -194,7 +194,7 @@
   <string name="keybag_password_input_next">Далей</string>
   <string name="keybag_password_input_prompt">Увядзіце код доступу</string>
   <string name="keybag_password_length_prompt">Увядзіце не менш %d лічбаў і літар</string>
-  <string name="keybag_password_reset_tip">Усе дадзеныя дыспетчара пароляў, якія захоўваюцца ў воблаку, будуць выдаленыя пасля скіду коду доступу. Усё роўна скінуць?</string>
+  <string name="keybag_password_reset_tip">Ваш пароль абаронены скразным шыфраваннем, таму аднавіць яго немагчыма. Скід пароля прывядзе да канчатковага выдалення пароляў, якія захоўваюцца ў воблаку. Паролі, што ўжо ёсць на гэтай прыладзе, застануцца без змен.</string>
   <string name="keybag_password_screen_lock_unknown">Не атрымалася праверыць блакаванне экрана. Замест гэтага ўсталюйце код доступу.</string>
   <string name="keybag_password_screen_lock_wrong">Вы ўвялі няправільнае блакаванне экрана</string>
   <string name="keybag_password_too_short">Няправільны фармат коду доступу</string>
@@ -203,7 +203,7 @@
   <string name="keybag_set_password_positive">Выкарыстоўваць блакаванне экрана</string>
   <string name="keybag_set_password_success_get">Зразумела</string>
   <string name="keybag_set_password_success_tip">Устаноўлена паспяхова. Вам трэба будзе ўвесці гэты код доступу на іншых прыладах, каб атрымаць доступ да зашыфраваных элементаў.</string>
-  <string name="keybag_set_password_title">Увага</string>
+  <string name="keybag_set_password_title">Скід пароля прывядзе да выдалення пароляў, якія захоўваюцца ў воблаку</string>
   <string name="ks_certificate_udpate_time">Абнаўленне сертыфіката</string>
   <string name="ks_certificate_version">Нумар сертыфіката</string>
   <string name="ks_download_certificate">Спампаваць сертыфікат</string>
@@ -1351,9 +1351,9 @@
   <string name="e2ee_data_protection_label_auto_fill_new">Паролі</string> 
   <string name="local_lockscreen_sub_title_passkeeper">Праверце блакіроўку экрана, каб сінхранізаваць паролі з воблакам</string> 
   <string name="micloud_label_name_password">Паролі</string> 
-  <string name="passkeeper_install_keybag_forget">Забылі код доступу?</string> 
+  <string name="passkeeper_install_keybag_forget">Забылі пароль? Скінуць</string> 
   <string name="passkeeper_install_keybag_forget_tip">Паролі не могуць быць перанесеныя, калі вы забылі код доступу.</string> 
-  <string name="passkeeper_install_keybag_title">Увядзіце код доступу для мэнэджэра пароляў</string> 
+  <string name="passkeeper_install_keybag_title">Перанос пароляў</string> 
   <string name="passkeeper_sync_off_confirm_content">Вы не зможаце сінхранізаваць новыя паролі з воблакам, калі адключыце гэтую функцыю.</string> 
   <string name="passkeeper_sync_on">Уключэнне…</string> 
   <string name="sync_on_success">Уключана паспяхова</string>
@@ -1409,21 +1409,21 @@
   <string name="device_location_tip">*Названае месцазнаходжанне вызначаецца сеткай і не з\'яўляецца дакладным. Калі гэты запыт на ўваход адправілі вы, націсніце \"Дазволіць\", каб убачыць код пацверджання.</string>
   <string name="fmt_calendar_date_picker_header_date">dd.MM.yyyy</string>
   <string name="miuix_popup_show_description">Усплываючае акно</string>
-  <string name="other_device_link">Змяніць прыладу для пацверджання</string>
-  <string name="other_lockscreen_verify_sub_title">Увядзіце пароль для разблакіроўкі экрана гэтай прылады</string>
-  <string name="other_lockscreen_verify_sub_title_pattern">Намалюйце графічны ключ для разблакіроўкі экрана гэтай прылады</string>
-  <string name="other_lockscreen_verify_title">Пацвердзіце пароль для разблакіроўкі экрана прылады %s</string>
-  <string name="other_lockscreen_verify_title_pattern">Пацвердзіце графічны ключ для разблакіроўкі экрана прылады %s</string>
+  <string name="other_device_link">Змяніць прыладу</string>
+  <string name="other_lockscreen_verify_sub_title">Выкарыстайце спосаб блакіроўкі экрана, усталяваны для гэтай прылады</string>
+  <string name="other_lockscreen_verify_sub_title_pattern">Намалюйце графічны ключ разблакіроўкі, усталяваны для гэтай прылады</string>
+  <string name="other_lockscreen_verify_title">Пацвердзіце блакіроўку экрана для %s</string>
+  <string name="other_lockscreen_verify_title_pattern">Пацвердзіце графічны ключ разблакіроўкі для %s</string>
   <string name="passport_two_factor_change_password_dialog_message">Калі гэты запыт адправілі не вы, рэкамендуем змяніць пароль.</string>
   <string name="passport_two_factor_change_password_dialog_negative_btn">Адмена</string>
   <string name="passport_two_factor_change_password_dialog_positive_btn">Змяніць</string>
   <string name="passport_two_factor_change_password_dialog_title">Змяніць пароль?</string>
   <string name="picker_title_none_selected">Абярыце нумар тэлефона</string>
-  <string name="resend_code_link">Адправіць паўторна</string>
+  <string name="resend_code_link">Адправіць яшчэ раз</string>
   <string name="share_sdk_search_online_title">Пошук у інтэрнэце</string>
-  <string name="use_other_verify_method">Іншыя спосабы пацверджання</string>
+  <string name="use_other_verify_method">Іншыя спосабы праверкі</string>
   <string name="verify_code_device_list_title">Код адпраўлены на наступныя прылады</string>
-  <string name="verify_code_no_receivable_device">Няма даступных прылад для атрымання кода. Калі ласка, выкарыстайце іншы спосаб пацверджання.</string>
+  <string name="verify_code_no_receivable_device">Няма даступнай прылады для атрымання кода. Паспрабуйце іншы спосаб праверкі.</string>
   <string name="verify_code_send_desc_1">Увядзіце код пацверджання, адпраўлены на %1$s, каб працягнуць</string>
   <string name="verify_code_send_desc_2">Увядзіце код пацверджання, адпраўлены на %1$s і %2$s, каб працягнуць</string>
   <string name="verify_code_send_desc_3">Увядзіце код пацверджання, адпраўлены на %1$s, %2$s і %3$s, каб працягнуць</string>
@@ -1431,7 +1431,7 @@
   <string name="verify_code_send_desc_5">Увядзіце код пацверджання, адпраўлены на %1$s, %2$s, %3$s, %4$s і %5$s, каб працягнуць</string>
   <string name="verify_code_view_all_devices">Прагледзець усе прылады</string>
   <string name="verify_dialog_point_device_code">Код пацверджання, атрыманы на іншай прыладзе</string>
-  <string name="verify_dialog_point_device_lock_password">Пароль для разблакіроўкі экрана іншай прылады</string>
+  <string name="verify_dialog_point_device_lock_password">Пароль блакіроўкі экрана іншай прылады</string>
   <string name="verify_warning_dialog_negative_btn_new">Забараніць</string>
   <string name="micloud_cloud_syncing_mobile_with_done">Сінхранізацыя %1$s праз мабільную сетку, выканана: %2$s</string>
   <string name="micloud_cloud_syncing_with_done">Сінхранізацыя %1$s, выканана: %2$s</string>
@@ -1452,4 +1452,5 @@
   <string name="micloud_cloud_tip_syncing_mobile">Выкананне рэзервовага капіявання праз мабільную сетку…</string>
   <string name="micloud_cloud_tip_write_error">Сінхранізацыя прыпынена. Перазапусціце праграму, каб працягнуць.</string>
   <string name="passkeeper_install_keybag_subtitle">Мэнэджар пароляў быў абноўлены. Каб перанесці наяўныя паролі, пацвердзіце код доступу (які складаецца як мінімум з %d лічбаў), які вы ўсталявалі пры ўключэнні воблачнай сінхранізацыі ў Xiaomi HyperOS 3 або больш ранняй версіі.</string>
+  <string name="keybag_dialog_reset">Скінуць</string>
 </resources>

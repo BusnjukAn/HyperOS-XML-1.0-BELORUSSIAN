@@ -7696,7 +7696,7 @@ Xiaomi Gaming Cooler"</string>
   <string name="pc_battery_history_accessibility_item_chart_single">Час выкарыстання з моманту апошняй зарадкі: %1$s</string>
   <string name="pc_battery_history_accessibility_item_consueme_list">%1$s, Выкарыстанне батарэі: %2$s</string>
   <string name="pc_health_charge_default">Зарадзіць поўнасцю</string>
-  <string name="pc_health_charge_protect_summary_new">Каб падоўжыць тэрмін службы батарэі, прылада спыніць зарадку, калі ўзровень зарада дасягне %1$s, і цалкам зарадзіцца толькі па раскладзе.</string>
+  <string name="pc_health_charge_protect_summary_new">Каб падоўжыць тэрмін службы батарэi, прылада спыніць зарадку, калі ўзровень зараду дасягне %1$s, і перыядычна будзе зараджацца цалкам</string>
   <string name="pc_is_exiting_low_temperature">Выключэнне\nрэжыму холадаўстойлівасці</string>
   <string name="talkback_virus_scan_omitted">Не скануецца</string>
   <string name="talkback_virus_scan_risky">Небяспечна</string>
@@ -7954,7 +7954,7 @@ Xiaomi Gaming Cooler"</string>
   <string name="pp_agent_screen_ctl_app_disable">%1$s зараз не можа кіравацца %2$s.</string>
   <string name="pp_agent_screen_ctl_desc">Калі гэтая функцыя ўключана, %s можа дапамагчы вам кіраваць праграмамі на гэтай прыладзе.</string>
   <string name="pp_agent_screen_info">Распазнаванне экрана AI</string>
-  <string name="pp_agent_screen_info_desc">Калі гэтая функцыя ўключана, %s можа распазнаваць і атрымліваць доступ да змесціва вашага экрана ў рэальным часе.</string>
+  <string name="pp_agent_screen_info_desc">%s можа распазнаваць і атрымліваць доступ да змесціва вашага экрана ў рэальным часе.</string>
   <string name="pp_agent_screen_privacy">Распазнаванне экрана AI і разумнае кіраванне</string>
   <string name="pp_lead_down_calenadr">Усталяваць Каляндар</string>
   <string name="pp_lead_down_calenadr_desc">Падзеі і напаміны прадастаўляюцца праграмай Каляндар. Усталюйце яе, каб выкарыстоўваць гэтыя функцыі.</string>
